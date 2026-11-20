@@ -1,0 +1,71 @@
+class,setting,label,n,pct,n_total
+Other immunosuppressants,off_label_use,Off-label use,1489,4.658074203841582,31966
+Other immunosuppressants,suicide_self_harm,Suicide / self-harm,17,0.05318150534943377,31966
+Other immunosuppressants,medication_error,Medication error,30,0.09384971532253018,31966
+Other immunosuppressants,accidental_exposure,Accidental exposure,3,0.009384971532253018,31966
+Other immunosuppressants,abuse_misuse,Abuse / misuse,26,0.08133641994619283,31966
+Other immunosuppressants,unspecified_overdose,Unspecified overdose,26,0.08133641994619283,31966
+Other immunosuppressants,spontaneous_unspecified,No exposure-circumstance term,30375,95.02283676406182,31966
+Direct factor Xa inhibitors,off_label_use,Off-label use,847,2.657921988263721,31867
+Direct factor Xa inhibitors,suicide_self_harm,Suicide / self-harm,234,0.7343019424483007,31867
+Direct factor Xa inhibitors,medication_error,Medication error,322,1.0104496814886874,31867
+Direct factor Xa inhibitors,accidental_exposure,Accidental exposure,7,0.021966297423667118,31867
+Direct factor Xa inhibitors,abuse_misuse,Abuse / misuse,11,0.03451846738004832,31867
+Direct factor Xa inhibitors,unspecified_overdose,Unspecified overdose,121,0.3797031411805316,31867
+Direct factor Xa inhibitors,spontaneous_unspecified,No exposure-circumstance term,30325,95.16113848181504,31867
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,off_label_use,Off-label use,1873,7.9374496758062465,23597
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,suicide_self_harm,Suicide / self-harm,31,0.13137263211425182,23597
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,medication_error,Medication error,131,0.5551553163537738,23597
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,accidental_exposure,Accidental exposure,0,0.0,23597
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,abuse_misuse,Abuse / misuse,4,0.01695130736958088,23597
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,unspecified_overdose,Unspecified overdose,70,0.29664787896766537,23597
+PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,spontaneous_unspecified,No exposure-circumstance term,21488,91.06242318938848,23597
+Antihypertensives for pulmonary arterial hypertension,off_label_use,Off-label use,162,0.9760800144604447,16597
+Antihypertensives for pulmonary arterial hypertension,suicide_self_harm,Suicide / self-harm,6,0.03615111164668314,16597
+Antihypertensives for pulmonary arterial hypertension,medication_error,Medication error,85,0.512140748328011,16597
+Antihypertensives for pulmonary arterial hypertension,accidental_exposure,Accidental exposure,2,0.012050370548894379,16597
+Antihypertensives for pulmonary arterial hypertension,abuse_misuse,Abuse / misuse,13,0.07832740856781346,16597
+Antihypertensives for pulmonary arterial hypertension,unspecified_overdose,Unspecified overdose,15,0.09037777911670784,16597
+Antihypertensives for pulmonary arterial hypertension,spontaneous_unspecified,No exposure-circumstance term,16314,98.29487256733144,16597
+Systemic corticosteroids (A01AC),off_label_use,Off-label use,1554,11.653543307086615,13335
+Systemic corticosteroids (A01AC),suicide_self_harm,Suicide / self-harm,23,0.17247844019497563,13335
+Systemic corticosteroids (A01AC),medication_error,Medication error,70,0.5249343832020997,13335
+Systemic corticosteroids (A01AC),accidental_exposure,Accidental exposure,1,0.0074990626171728535,13335
+Systemic corticosteroids (A01AC),abuse_misuse,Abuse / misuse,99,0.7424071991001124,13335
+Systemic corticosteroids (A01AC),unspecified_overdose,Unspecified overdose,67,0.5024371953505812,13335
+Systemic corticosteroids (A01AC),spontaneous_unspecified,No exposure-circumstance term,11521,86.39670041244844,13335
+Pyrimidine analogues,off_label_use,Off-label use,707,5.637508970576509,12541
+Pyrimidine analogues,suicide_self_harm,Suicide / self-harm,2,0.015947691571645006,12541
+Pyrimidine analogues,medication_error,Medication error,54,0.4305876724344151,12541
+Pyrimidine analogues,accidental_exposure,Accidental exposure,0,0.0,12541
+Pyrimidine analogues,abuse_misuse,Abuse / misuse,1,0.007973845785822503,12541
+Pyrimidine analogues,unspecified_overdose,Unspecified overdose,142,1.1322861015867953,12541
+Pyrimidine analogues,spontaneous_unspecified,No exposure-circumstance term,11635,92.77569571804482,12541
+Other protein kinase inhibitors,off_label_use,Off-label use,472,4.054634481573748,11641
+Other protein kinase inhibitors,suicide_self_harm,Suicide / self-harm,11,0.09449360020616786,11641
+Other protein kinase inhibitors,medication_error,Medication error,94,0.8074907653981617,11641
+Other protein kinase inhibitors,accidental_exposure,Accidental exposure,0,0.0,11641
+Other protein kinase inhibitors,abuse_misuse,Abuse / misuse,13,0.11167425478910746,11641
+Other protein kinase inhibitors,unspecified_overdose,Unspecified overdose,22,0.18898720041233572,11641
+Other protein kinase inhibitors,spontaneous_unspecified,No exposure-circumstance term,11029,94.74271969762047,11641
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,off_label_use,Off-label use,458,3.957487254817247,11573
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,suicide_self_harm,Suicide / self-harm,21,0.18145683919467726,11573
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,medication_error,Medication error,87,0.7517497623779487,11573
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,accidental_exposure,Accidental exposure,1,0.008640801866413203,11573
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,abuse_misuse,Abuse / misuse,17,0.14689363172902445,11573
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,unspecified_overdose,Unspecified overdose,17,0.14689363172902445,11573
+Tumor necrosis factor alpha (TNF-alpha) inhibitors,spontaneous_unspecified,No exposure-circumstance term,10972,94.80687807828566,11573
+Platelet aggregation inhibitors excl. heparin,off_label_use,Off-label use,405,3.630333452850484,11156
+Platelet aggregation inhibitors excl. heparin,suicide_self_harm,Suicide / self-harm,111,0.9949802796701327,11156
+Platelet aggregation inhibitors excl. heparin,medication_error,Medication error,178,1.5955539619935462,11156
+Platelet aggregation inhibitors excl. heparin,accidental_exposure,Accidental exposure,3,0.026891358910003587,11156
+Platelet aggregation inhibitors excl. heparin,abuse_misuse,Abuse / misuse,15,0.13445679455001794,11156
+Platelet aggregation inhibitors excl. heparin,unspecified_overdose,Unspecified overdose,32,0.28684116170670493,11156
+Platelet aggregation inhibitors excl. heparin,spontaneous_unspecified,No exposure-circumstance term,10412,93.33094299031912,11156
+Other antipsychotics,off_label_use,Off-label use,270,2.573389248951582,10492
+Other antipsychotics,suicide_self_harm,Suicide / self-harm,150,1.42966069386199,10492
+Other antipsychotics,medication_error,Medication error,276,2.6305756767060617,10492
+Other antipsychotics,accidental_exposure,Accidental exposure,0,0.0,10492
+Other antipsychotics,abuse_misuse,Abuse / misuse,12,0.1143728555089592,10492
+Other antipsychotics,unspecified_overdose,Unspecified overdose,167,1.5916889058330157,10492
+Other antipsychotics,spontaneous_unspecified,No exposure-circumstance term,9617,91.6603126191384,10492

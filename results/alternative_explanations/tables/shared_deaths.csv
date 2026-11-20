@@ -1,0 +1,31 @@
+rank,pair,n deaths,% also in another pair (any),% also under another drug class
+1,Benzodiazepine derivatives -> Completed suicide,11587,73.7,70.3
+2,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors -> Malignant neoplasm progression,11249,11.1,11.1
+3,Anilides -> Completed suicide,9262,52.7,52.7
+4,Selective serotonin reuptake inhibitors -> Completed suicide,9249,59.5,59.5
+5,Other antidepressants -> Completed suicide,8225,62.2,62.2
+6,Natural opium alkaloids -> Completed suicide,6570,66.1,65.3
+7,"Diazepines, oxazepines, thiazepines and oxepines -> Completed suicide",6191,63.2,63.2
+8,Direct factor Xa inhibitors -> Gastrointestinal haemorrhage,5104,44.6,44.6
+9,Systemic corticosteroids (A01AC) -> Pneumonia,3839,77.6,71.8
+10,Natural opium alkaloids -> Pain,3801,60.5,54.8
+11,Other protein kinase inhibitors -> Malignant neoplasm progression,3714,40.3,32.5
+12,Other immunosuppressants -> Pneumonia,3708,54.2,54.2
+13,CD20 (Clusters of Differentiation 20) inhibitors -> Pneumonia,3387,66.5,60.2
+14,Antihypertensives for pulmonary arterial hypertension -> Dyspnoea,3232,33.6,33.6
+15,Tumor necrosis factor alpha (TNF-alpha) inhibitors -> Pneumonia,3087,58.0,53.7
+16,Benzodiazepine derivatives -> Cardio-respiratory arrest,3063,47.5,34.6
+17,Platelet aggregation inhibitors excl. heparin -> Dyspnoea,2963,38.2,38.2
+18,CD20 (Clusters of Differentiation 20) inhibitors -> Infection,2951,55.8,47.4
+19,Folic acid analogues -> Pneumonia,2900,72.0,72.0
+20,Systemic corticosteroids (A01AC) -> Sepsis,2851,53.6,38.6
+21,Tumor necrosis factor alpha (TNF-alpha) inhibitors -> Fatigue,2831,93.7,87.4
+22,Natural opium alkaloids -> Vomiting,2785,70.7,65.2
+23,CD20 (Clusters of Differentiation 20) inhibitors -> Fatigue,2757,86.7,77.6
+24,Tumor necrosis factor alpha (TNF-alpha) inhibitors -> Pain,2721,87.1,80.3
+25,Aspirin (A01AD) -> Gastrointestinal haemorrhage,2624,86.4,86.4
+26,Nitrogen mustard analogues -> Sepsis,2585,41.5,41.5
+27,Tumor necrosis factor alpha (TNF-alpha) inhibitors -> Malaise,2556,79.2,71.2
+28,Systemic corticosteroids (A01AC) -> Multiple organ dysfunction syndrome,2548,27.5,12.3
+29,Other protein kinase inhibitors -> Diarrhoea,2533,17.3,5.8
+30,Natural opium alkaloids -> Fatigue,2532,93.3,88.8

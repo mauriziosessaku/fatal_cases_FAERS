@@ -1,0 +1,71 @@
+class,setting,label,n,pct,n_total
+Benzodiazepine derivatives,off_label_use,Off-label use,103,1.880934989043097,5476
+Benzodiazepine derivatives,suicide_self_harm,Suicide / self-harm,1307,23.867786705624543,5476
+Benzodiazepine derivatives,medication_error,Medication error,160,2.9218407596785974,5476
+Benzodiazepine derivatives,accidental_exposure,Accidental exposure,32,0.5843681519357194,5476
+Benzodiazepine derivatives,abuse_misuse,Abuse / misuse,1965,35.883856829802774,5476
+Benzodiazepine derivatives,unspecified_overdose,Unspecified overdose,1031,18.827611395178963,5476
+Benzodiazepine derivatives,spontaneous_unspecified,No exposure-circumstance term,878,16.033601168736304,5476
+Fentanyl (N01AH),off_label_use,Off-label use,47,1.0282213957558521,4571
+Fentanyl (N01AH),suicide_self_harm,Suicide / self-harm,219,4.791074163202801,4571
+Fentanyl (N01AH),medication_error,Medication error,81,1.7720411288558302,4571
+Fentanyl (N01AH),accidental_exposure,Accidental exposure,21,0.45941807044410415,4571
+Fentanyl (N01AH),abuse_misuse,Abuse / misuse,3256,71.23167796980967,4571
+Fentanyl (N01AH),unspecified_overdose,Unspecified overdose,619,13.541894552614307,4571
+Fentanyl (N01AH),spontaneous_unspecified,No exposure-circumstance term,328,7.175672719317436,4571
+Natural opium alkaloids,off_label_use,Off-label use,32,0.7675701607100024,4169
+Natural opium alkaloids,suicide_self_harm,Suicide / self-harm,585,14.032142000479732,4169
+Natural opium alkaloids,medication_error,Medication error,198,4.74934036939314,4169
+Natural opium alkaloids,accidental_exposure,Accidental exposure,11,0.2638522427440633,4169
+Natural opium alkaloids,abuse_misuse,Abuse / misuse,1690,40.537299112497,4169
+Natural opium alkaloids,unspecified_overdose,Unspecified overdose,916,21.97169585032382,4169
+Natural opium alkaloids,spontaneous_unspecified,No exposure-circumstance term,737,17.678100263852244,4169
+Selective serotonin reuptake inhibitors,off_label_use,Off-label use,10,0.32873109796186717,3042
+Selective serotonin reuptake inhibitors,suicide_self_harm,Suicide / self-harm,1413,46.44970414201183,3042
+Selective serotonin reuptake inhibitors,medication_error,Medication error,54,1.7751479289940828,3042
+Selective serotonin reuptake inhibitors,accidental_exposure,Accidental exposure,12,0.39447731755424065,3042
+Selective serotonin reuptake inhibitors,abuse_misuse,Abuse / misuse,596,19.592373438527286,3042
+Selective serotonin reuptake inhibitors,unspecified_overdose,Unspecified overdose,506,16.63379355687048,3042
+Selective serotonin reuptake inhibitors,spontaneous_unspecified,No exposure-circumstance term,451,14.82577251808021,3042
+Anilides,off_label_use,Off-label use,42,1.4146177164028293,2969
+Anilides,suicide_self_harm,Suicide / self-harm,1008,33.9508251936679,2969
+Anilides,medication_error,Medication error,86,2.896598181205793,2969
+Anilides,accidental_exposure,Accidental exposure,8,0.2694509936005389,2969
+Anilides,abuse_misuse,Abuse / misuse,603,20.30986864264062,2969
+Anilides,unspecified_overdose,Unspecified overdose,599,20.17514314584035,2969
+Anilides,spontaneous_unspecified,No exposure-circumstance term,623,20.983496126641967,2969
+"Diazepines, oxazepines, thiazepines and oxepines",off_label_use,Off-label use,38,1.5169660678642714,2505
+"Diazepines, oxazepines, thiazepines and oxepines",suicide_self_harm,Suicide / self-harm,1055,42.115768463073856,2505
+"Diazepines, oxazepines, thiazepines and oxepines",medication_error,Medication error,49,1.9560878243512974,2505
+"Diazepines, oxazepines, thiazepines and oxepines",accidental_exposure,Accidental exposure,6,0.23952095808383234,2505
+"Diazepines, oxazepines, thiazepines and oxepines",abuse_misuse,Abuse / misuse,252,10.059880239520957,2505
+"Diazepines, oxazepines, thiazepines and oxepines",unspecified_overdose,Unspecified overdose,385,15.369261477045908,2505
+"Diazepines, oxazepines, thiazepines and oxepines",spontaneous_unspecified,No exposure-circumstance term,720,28.74251497005988,2505
+Drugs used in opioid dependence,off_label_use,Off-label use,14,0.6076388888888888,2304
+Drugs used in opioid dependence,suicide_self_harm,Suicide / self-harm,143,6.206597222222222,2304
+Drugs used in opioid dependence,medication_error,Medication error,76,3.298611111111111,2304
+Drugs used in opioid dependence,accidental_exposure,Accidental exposure,9,0.390625,2304
+Drugs used in opioid dependence,abuse_misuse,Abuse / misuse,1220,52.951388888888886,2304
+Drugs used in opioid dependence,unspecified_overdose,Unspecified overdose,451,19.57465277777778,2304
+Drugs used in opioid dependence,spontaneous_unspecified,No exposure-circumstance term,391,16.97048611111111,2304
+Ethanol and isopropyl alcohol (D08AX),off_label_use,Off-label use,17,0.746268656716418,2278
+Ethanol and isopropyl alcohol (D08AX),suicide_self_harm,Suicide / self-harm,758,33.274802458296755,2278
+Ethanol and isopropyl alcohol (D08AX),medication_error,Medication error,42,1.8437225636523267,2278
+Ethanol and isopropyl alcohol (D08AX),accidental_exposure,Accidental exposure,9,0.39508340649692714,2278
+Ethanol and isopropyl alcohol (D08AX),abuse_misuse,Abuse / misuse,880,38.63037752414399,2278
+Ethanol and isopropyl alcohol (D08AX),unspecified_overdose,Unspecified overdose,292,12.818261633011414,2278
+Ethanol and isopropyl alcohol (D08AX),spontaneous_unspecified,No exposure-circumstance term,280,12.291483757682178,2278
+Other antidepressants,off_label_use,Off-label use,7,0.3878116343490305,1805
+Other antidepressants,suicide_self_harm,Suicide / self-harm,747,41.38504155124654,1805
+Other antidepressants,medication_error,Medication error,45,2.4930747922437675,1805
+Other antidepressants,accidental_exposure,Accidental exposure,2,0.11080332409972299,1805
+Other antidepressants,abuse_misuse,Abuse / misuse,372,20.609418282548475,1805
+Other antidepressants,unspecified_overdose,Unspecified overdose,301,16.67590027700831,1805
+Other antidepressants,spontaneous_unspecified,No exposure-circumstance term,331,18.337950138504155,1805
+Cocaine (N01BC),off_label_use,Off-label use,7,0.39660056657223797,1765
+Cocaine (N01BC),suicide_self_harm,Suicide / self-harm,175,9.91501416430595,1765
+Cocaine (N01BC),medication_error,Medication error,37,2.096317280453258,1765
+Cocaine (N01BC),accidental_exposure,Accidental exposure,5,0.28328611898017,1765
+Cocaine (N01BC),abuse_misuse,Abuse / misuse,999,56.60056657223796,1765
+Cocaine (N01BC),unspecified_overdose,Unspecified overdose,261,14.787535410764873,1765
+Cocaine (N01BC),spontaneous_unspecified,No exposure-circumstance term,281,15.920679886685553,1765

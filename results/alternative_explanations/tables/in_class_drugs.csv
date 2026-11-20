@@ -1,0 +1,31 @@
+rank,ATC class,event,top in-class products (% of cases)
+1,Benzodiazepine derivatives,Completed suicide,Alprazolam 38%; Clonazepam 27%; Lorazepam 20%; Diazepam 18%; Temazepam 7%
+2,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,Malignant neoplasm progression,Pembrolizumab 49%; Nivolumab 47%; Durvalumab 3%; Atezolizumab 1%
+3,Anilides,Completed suicide,Acetaminophen 65%; Acetaminophen / Hydrocodone 37%
+4,Selective serotonin reuptake inhibitors,Completed suicide,Citalopram 27%; Fluoxetine 27%; Sertraline 24%; Escitalopram Oxalate 17%; Paroxetine 10%
+5,Other antidepressants,Completed suicide,Venlafaxine 35%; Trazodone 34%; Duloxetine 23%; Mirtazapine 18%
+6,Natural opium alkaloids,Completed suicide,Oxycodone 64%; Morphine 22%; Acetaminophen / Oxycodone 20%; Hydromorphone 10%; Oxymorphone 3%
+7,"Diazepines, oxazepines, thiazepines and oxepines",Completed suicide,Quetiapine 76%; Olanzapine 22%; Clozapine 7%
+8,Direct factor Xa inhibitors,Gastrointestinal haemorrhage,Rivaroxaban 91%; Apixaban 10%
+9,Systemic corticosteroids (A01AC),Pneumonia,Dexamethasone 49%; Hydrocortisone 29%; Prednisolone 27%; Triamcinolone Acetonide 13%
+10,Natural opium alkaloids,Pain,Oxycodone 80%; Morphine 30%; Acetaminophen / Oxycodone 29%; Oxycodone Terephthalate 27%; Hydromorphone 21%
+11,Other protein kinase inhibitors,Malignant neoplasm progression,Lenvatinib 46%; Cabozantinib S-Malate 26%; Pazopanib 15%; Nintedanib 10%; Sunitinib Malate 2%
+12,Other immunosuppressants,Pneumonia,Lenalidomide 44%; Azathioprine 29%; Pomalidomide 18%; Pirfenidone 8%; Thalidomide 5%
+13,CD20 (Clusters of Differentiation 20) inhibitors,Pneumonia,Rituximab 96%; Obinutuzumab 5%
+14,Antihypertensives for pulmonary arterial hypertension,Dyspnoea,Macitentan 51%; Ambrisentan 20%; Bosentan 17%; Riociguat 14%; Tadalafil 7%
+15,Tumor necrosis factor alpha (TNF-alpha) inhibitors,Pneumonia,Adalimumab 64%; Infliximab 45%; Etanercept 42%; Golimumab 41%; Certolizumab Pegol 40%
+16,Benzodiazepine derivatives,Cardio-respiratory arrest,Alprazolam 44%; Clonazepam 26%; Diazepam 22%; Lorazepam 13%; Temazepam 7%
+17,Platelet aggregation inhibitors excl. heparin,Dyspnoea,Treprostinil 44%; Selexipag 23%; Epoprostenol 22%; Clopidogrel Bisulfate 7%; Iloprost 6%
+18,CD20 (Clusters of Differentiation 20) inhibitors,Infection,Rituximab 98%; Obinutuzumab 3%
+19,Folic acid analogues,Pneumonia,Methotrexate 91%; Pemetrexed 9%
+20,Systemic corticosteroids (A01AC),Sepsis,Dexamethasone 52%; Prednisolone 43%; Hydrocortisone 10%; Triamcinolone Acetonide 0%
+21,Tumor necrosis factor alpha (TNF-alpha) inhibitors,Fatigue,Adalimumab 85%; Infliximab 74%; Etanercept 71%; Certolizumab Pegol 69%; Golimumab 66%
+22,Natural opium alkaloids,Vomiting,Oxycodone 63%; Oxycodone Terephthalate 36%; Morphine 26%; Hydromorphone 24%; Acetaminophen / Oxycodone 21%
+23,CD20 (Clusters of Differentiation 20) inhibitors,Fatigue,Rituximab 99%; Obinutuzumab 1%
+24,Tumor necrosis factor alpha (TNF-alpha) inhibitors,Pain,Adalimumab 82%; Infliximab 74%; Golimumab 65%; Etanercept 63%; Certolizumab Pegol 61%
+25,Aspirin (A01AD),Gastrointestinal haemorrhage,Aspirin 100%; Aspirin / Oxycodone 0%
+26,Nitrogen mustard analogues,Sepsis,Cyclophosphamide 81%; Ifosfamide 16%; Melphalan 12%; Bendamustine 10%
+27,Tumor necrosis factor alpha (TNF-alpha) inhibitors,Malaise,Adalimumab 82%; Infliximab 63%; Etanercept 61%; Golimumab 58%; Certolizumab Pegol 57%
+28,Systemic corticosteroids (A01AC),Multiple organ dysfunction syndrome,Dexamethasone 50%; Prednisolone 42%; Hydrocortisone 13%; Triamcinolone Acetonide 1%
+29,Other protein kinase inhibitors,Diarrhoea,Nintedanib 44%; Lenvatinib 14%; Cabozantinib S-Malate 13%; Sunitinib Malate 11%; Sorafenib 11%
+30,Natural opium alkaloids,Fatigue,Oxycodone 68%; Oxycodone Terephthalate 43%; Acetaminophen / Oxycodone 31%; Morphine 26%; Hydromorphone 20%

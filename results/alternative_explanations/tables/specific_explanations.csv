@@ -1,0 +1,662 @@
+rank,category,explanation,n,pct
+1,Other drug with the same risk (other class),Antidepressant,5814,50.18
+1,Other drug with the same risk (other class),Opioid,4967,42.87
+1,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,3646,31.47
+1,Other drug with the same risk (other class),Cardiovascular drug,3174,27.39
+1,Other drug with the same risk (other class),Paracetamol,3078,26.56
+1,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,2920,25.2
+1,Other drug with the same risk (other class),Antipsychotic,2498,21.56
+1,Other drug with the same risk (other class),Z-drug/barbiturate,1713,14.78
+1,Other drug with the same risk (other class),Sedating antihistamine,1416,12.22
+1,Other drug with the same risk (other class),Muscle relaxant,1385,11.95
+1,"Alcohol, illicit drug or toxic substance",Alcohol,1312,11.32
+1,Other drug with the same risk (other class),Antidiabetic,731,6.31
+1,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),705,6.08
+1,"Alcohol, illicit drug or toxic substance",Illicit drug,698,6.02
+1,Other drug with the same risk (other class),Stimulant,657,5.67
+1,Underlying disease / confounding by indication,Psychiatric disorder (indication),386,3.33
+1,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,286,2.47
+1,Other drug with the same risk (other class),Lithium,219,1.89
+1,Other drug with the same risk (other class),Salicylate,204,1.76
+1,Other drug with the same risk (other class),Other toxic drug,178,1.54
+1,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,164,1.42
+2,Underlying disease / confounding by indication,Cancer progression (the event itself),11226,99.8
+2,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,79,0.7
+2,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,12,0.11
+2,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,7,0.06
+2,"Alcohol, illicit drug or toxic substance",Illicit drug,6,0.05
+2,"Alcohol, illicit drug or toxic substance",Alcohol,1,0.01
+2,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,1,0.01
+3,Other drug with the same risk (other class),Opioid,4906,52.97
+3,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,3425,36.98
+3,Other drug with the same risk (other class),Antidepressant,2920,31.53
+3,Other drug with the same risk (other class),Benzodiazepine,2538,27.4
+3,Other drug with the same risk (other class),Cardiovascular drug,1742,18.81
+3,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,1581,17.07
+3,Other drug with the same risk (other class),Sedating antihistamine,1256,13.56
+3,"Alcohol, illicit drug or toxic substance",Alcohol,1247,13.46
+3,Other drug with the same risk (other class),Antipsychotic,1014,10.95
+3,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),958,10.34
+3,Other drug with the same risk (other class),Muscle relaxant,955,10.31
+3,Other drug with the same risk (other class),Z-drug/barbiturate,872,9.41
+3,Other drug with the same risk (other class),Antidiabetic,523,5.65
+3,"Alcohol, illicit drug or toxic substance",Illicit drug,431,4.65
+3,Other drug with the same risk (other class),Salicylate,373,4.03
+3,Other drug with the same risk (other class),Stimulant,356,3.84
+3,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,285,3.08
+3,Other drug with the same risk (other class),Other toxic drug,261,2.82
+3,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,90,0.97
+3,Other drug with the same risk (other class),Lithium,89,0.96
+3,Underlying disease / confounding by indication,Psychiatric disorder (indication),57,0.62
+4,Other drug with the same risk (other class),Antidepressant,3697,39.97
+4,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,3425,37.03
+4,Other drug with the same risk (other class),Benzodiazepine,3086,33.37
+4,Other drug with the same risk (other class),Cardiovascular drug,2812,30.4
+4,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,2624,28.37
+4,Other drug with the same risk (other class),Antipsychotic,2401,25.96
+4,Other drug with the same risk (other class),Opioid,2183,23.6
+4,Other drug with the same risk (other class),Paracetamol,1848,19.98
+4,Other drug with the same risk (other class),Sedating antihistamine,1642,17.75
+4,"Alcohol, illicit drug or toxic substance",Alcohol,1364,14.75
+4,Underlying disease / confounding by indication,Psychiatric disorder (indication),911,9.85
+4,Other drug with the same risk (other class),Muscle relaxant,909,9.83
+4,Other drug with the same risk (other class),Z-drug/barbiturate,885,9.57
+4,Other drug with the same risk (other class),Antidiabetic,675,7.3
+4,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),645,6.97
+4,Other drug with the same risk (other class),Stimulant,525,5.68
+4,"Alcohol, illicit drug or toxic substance",Illicit drug,437,4.72
+4,Other drug with the same risk (other class),Other toxic drug,278,3.01
+4,Other drug with the same risk (other class),Salicylate,249,2.69
+4,Other drug with the same risk (other class),Lithium,192,2.08
+4,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,155,1.68
+4,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,106,1.15
+5,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,2843,34.57
+5,Other drug with the same risk (other class),Benzodiazepine,2711,32.96
+5,Other drug with the same risk (other class),Cardiovascular drug,2625,31.91
+5,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,2576,31.32
+5,Other drug with the same risk (other class),Antidepressant,2212,26.89
+5,Other drug with the same risk (other class),Opioid,2212,26.89
+5,Other drug with the same risk (other class),Antipsychotic,2122,25.8
+5,Other drug with the same risk (other class),Paracetamol,1563,19.0
+5,Other drug with the same risk (other class),Sedating antihistamine,1286,15.64
+5,"Alcohol, illicit drug or toxic substance",Alcohol,1122,13.64
+5,Other drug with the same risk (other class),Muscle relaxant,1066,12.96
+5,Other drug with the same risk (other class),Z-drug/barbiturate,994,12.09
+5,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),606,7.37
+5,Underlying disease / confounding by indication,Psychiatric disorder (indication),537,6.53
+5,Other drug with the same risk (other class),Antidiabetic,523,6.36
+5,"Alcohol, illicit drug or toxic substance",Illicit drug,385,4.68
+5,Other drug with the same risk (other class),Stimulant,344,4.18
+5,Other drug with the same risk (other class),Lithium,185,2.25
+5,Other drug with the same risk (other class),Other toxic drug,167,2.03
+5,Other drug with the same risk (other class),Salicylate,167,2.03
+5,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,110,1.34
+5,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,103,1.25
+6,Other drug with the same risk (other class),Benzodiazepine,2639,40.17
+6,Other drug with the same risk (other class),Paracetamol,2578,39.24
+6,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,2129,32.4
+6,Other drug with the same risk (other class),Antidepressant,2126,32.36
+6,Other drug with the same risk (other class),Opioid,1936,29.47
+6,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,1248,19.0
+6,Other drug with the same risk (other class),Muscle relaxant,962,14.64
+6,Other drug with the same risk (other class),Cardiovascular drug,952,14.49
+6,Other drug with the same risk (other class),Antipsychotic,760,11.57
+6,Other drug with the same risk (other class),Z-drug/barbiturate,756,11.51
+6,Other drug with the same risk (other class),Sedating antihistamine,744,11.32
+6,"Alcohol, illicit drug or toxic substance",Alcohol,696,10.59
+6,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,621,9.45
+6,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),543,8.26
+6,"Alcohol, illicit drug or toxic substance",Illicit drug,459,6.99
+6,Other drug with the same risk (other class),Stimulant,328,4.99
+6,Other drug with the same risk (other class),Antidiabetic,244,3.71
+6,Other drug with the same risk (other class),Other toxic drug,126,1.92
+6,Other drug with the same risk (other class),Salicylate,97,1.48
+6,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,84,1.28
+6,Underlying disease / confounding by indication,Psychiatric disorder (indication),77,1.17
+6,Other drug with the same risk (other class),Lithium,34,0.52
+7,Other drug with the same risk (other class),Antidepressant,3384,54.66
+7,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,2647,42.76
+7,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,2087,33.71
+7,Other drug with the same risk (other class),Benzodiazepine,2004,32.37
+7,Other drug with the same risk (other class),Cardiovascular drug,1417,22.89
+7,Other drug with the same risk (other class),Opioid,1212,19.58
+7,Other drug with the same risk (other class),Paracetamol,1052,16.99
+7,Other drug with the same risk (other class),Sedating antihistamine,910,14.7
+7,Other drug with the same risk (other class),Antipsychotic,712,11.5
+7,"Alcohol, illicit drug or toxic substance",Alcohol,710,11.47
+7,Other drug with the same risk (other class),Z-drug/barbiturate,687,11.1
+7,Underlying disease / confounding by indication,Psychiatric disorder (indication),545,8.8
+7,Other drug with the same risk (other class),Muscle relaxant,451,7.28
+7,Other drug with the same risk (other class),Antidiabetic,405,6.54
+7,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),355,5.73
+7,"Alcohol, illicit drug or toxic substance",Illicit drug,354,5.72
+7,Other drug with the same risk (other class),Stimulant,333,5.38
+7,Other drug with the same risk (other class),Lithium,277,4.47
+7,Other drug with the same risk (other class),Salicylate,195,3.15
+7,Other drug with the same risk (other class),Other toxic drug,179,2.89
+7,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,69,1.11
+7,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,36,0.58
+8,Other drug with the same risk (other class),Antiplatelet,2446,47.92
+8,Other drug with the same risk (other class),Anticoagulant,373,7.31
+8,Other drug with the same risk (other class),NSAID,275,5.39
+8,Other drug with the same risk (other class),SSRI/SNRI,249,4.88
+8,Competing fatal condition in the report,Stroke,227,4.45
+8,Competing fatal condition in the report,Heart failure/cardiomyopathy,160,3.13
+8,Competing fatal condition in the report,Sepsis/serious infection,154,3.02
+8,Other drug with the same risk (other class),Systemic corticosteroid,146,2.86
+8,Underlying disease / confounding by indication,Solid/unspecified cancer,135,2.64
+8,Competing fatal condition in the report,Pneumonia,108,2.12
+8,Competing fatal condition in the report,Pulmonary embolism,44,0.86
+8,Underlying disease / confounding by indication,Haematological malignancy,39,0.76
+8,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,24,0.47
+8,Competing fatal condition in the report,Injury/external cause,14,0.27
+8,Underlying disease / confounding by indication,Liver cirrhosis / varices,12,0.24
+8,Underlying disease / confounding by indication,End-stage renal disease,10,0.2
+8,Competing fatal condition in the report,COVID-19,9,0.18
+8,Underlying disease / confounding by indication,Peptic ulcer disease,2,0.04
+8,"Alcohol, illicit drug or toxic substance",Alcohol,2,0.04
+8,Other drug with the same risk (other class),Thrombolytic,2,0.04
+8,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,1,0.02
+8,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,1,0.02
+9,Other drug with the same risk (other class),Immunosuppressant/biologic,2015,52.49
+9,Underlying disease / confounding by indication,Haematological malignancy,1760,45.85
+9,Other drug with the same risk (other class),Chemotherapy/antineoplastic,1694,44.13
+9,Underlying disease / confounding by indication,Transplant / HIV,282,7.35
+9,Underlying disease / confounding by indication,Solid/unspecified cancer,153,3.99
+9,Competing fatal condition in the report,Heart failure/cardiomyopathy,146,3.8
+9,Competing fatal condition in the report,Major haemorrhage,106,2.76
+9,Underlying disease / confounding by indication,Drug given for the event / critical illness,87,2.27
+9,Competing fatal condition in the report,Other acute fatal event,81,2.11
+9,Competing fatal condition in the report,Ischaemic heart disease,69,1.8
+9,Underlying disease / confounding by indication,HLH,68,1.77
+9,Competing fatal condition in the report,Pulmonary embolism,61,1.59
+9,Competing fatal condition in the report,Stroke,59,1.54
+9,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,57,1.48
+9,Underlying disease / confounding by indication,COPD,35,0.91
+9,Underlying disease / confounding by indication,Liver cirrhosis / varices,31,0.81
+9,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,29,0.76
+9,Underlying disease / confounding by indication,IPF / interstitial lung disease,21,0.55
+9,Competing fatal condition in the report,Injury/external cause,19,0.49
+9,Underlying disease / confounding by indication,End-stage renal disease,5,0.13
+9,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,3,0.08
+9,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.03
+10,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,1356,35.67
+10,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,1029,27.07
+10,Underlying disease / confounding by indication,Solid/unspecified cancer,167,4.39
+10,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,105,2.76
+10,Competing fatal condition in the report,Sepsis/serious infection,103,2.71
+10,"Alcohol, illicit drug or toxic substance",Illicit drug,101,2.66
+10,Competing fatal condition in the report,Injury/external cause,81,2.13
+10,Competing fatal condition in the report,Pneumonia,58,1.53
+10,Competing fatal condition in the report,Heart failure/cardiomyopathy,46,1.21
+10,Competing fatal condition in the report,Ischaemic heart disease,44,1.16
+10,Competing fatal condition in the report,Respiratory failure,43,1.13
+10,Underlying disease / confounding by indication,COPD,39,1.03
+10,Competing fatal condition in the report,Stroke,32,0.84
+10,"Alcohol, illicit drug or toxic substance",Alcohol,26,0.68
+10,Underlying disease / confounding by indication,Haematological malignancy,25,0.66
+10,Competing fatal condition in the report,Major haemorrhage,21,0.55
+10,Competing fatal condition in the report,Organ failure,19,0.5
+10,Competing fatal condition in the report,Pulmonary embolism,18,0.47
+10,Competing fatal condition in the report,Other acute fatal event,12,0.32
+10,Underlying disease / confounding by indication,Liver cirrhosis / varices,11,0.29
+10,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,10,0.26
+10,Competing fatal condition in the report,COVID-19,7,0.18
+10,Underlying disease / confounding by indication,End-stage renal disease,5,0.13
+10,Underlying disease / confounding by indication,Transplant / HIV,5,0.13
+10,Underlying disease / confounding by indication,IPF / interstitial lung disease,1,0.03
+10,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),1,0.03
+10,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,1,0.03
+11,Underlying disease / confounding by indication,Cancer progression (the event itself),3713,99.97
+11,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,45,1.21
+11,"Alcohol, illicit drug or toxic substance",Illicit drug,5,0.13
+11,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.05
+12,Underlying disease / confounding by indication,Haematological malignancy,2265,61.08
+12,Other drug with the same risk (other class),Systemic corticosteroid,1566,42.23
+12,Other drug with the same risk (other class),Chemotherapy/antineoplastic,1088,29.34
+12,Other drug with the same risk (other class),Immunosuppressant/biologic,398,10.73
+12,Underlying disease / confounding by indication,IPF / interstitial lung disease,287,7.74
+12,Competing fatal condition in the report,Heart failure/cardiomyopathy,159,4.29
+12,Underlying disease / confounding by indication,Transplant / HIV,103,2.78
+12,Competing fatal condition in the report,Pulmonary embolism,84,2.27
+12,Competing fatal condition in the report,Ischaemic heart disease,83,2.24
+12,Competing fatal condition in the report,Stroke,83,2.24
+12,Competing fatal condition in the report,Major haemorrhage,80,2.16
+12,Underlying disease / confounding by indication,COPD,47,1.27
+12,Underlying disease / confounding by indication,Solid/unspecified cancer,43,1.16
+12,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,39,1.05
+12,Competing fatal condition in the report,Other acute fatal event,26,0.7
+12,Competing fatal condition in the report,Injury/external cause,18,0.49
+12,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,12,0.32
+12,Underlying disease / confounding by indication,End-stage renal disease,8,0.22
+12,Underlying disease / confounding by indication,Liver cirrhosis / varices,4,0.11
+12,Underlying disease / confounding by indication,HLH,3,0.08
+12,Underlying disease / confounding by indication,Drug given for the event / critical illness,2,0.05
+12,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,1,0.03
+12,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.03
+13,Other drug with the same risk (other class),Chemotherapy/antineoplastic,1316,38.85
+13,Underlying disease / confounding by indication,Haematological malignancy,1230,36.32
+13,Other drug with the same risk (other class),Systemic corticosteroid,1158,34.19
+13,Other drug with the same risk (other class),Immunosuppressant/biologic,884,26.1
+13,Underlying disease / confounding by indication,Transplant / HIV,188,5.55
+13,Competing fatal condition in the report,Other acute fatal event,131,3.87
+13,Underlying disease / confounding by indication,Solid/unspecified cancer,120,3.54
+13,Competing fatal condition in the report,Heart failure/cardiomyopathy,103,3.04
+13,Competing fatal condition in the report,Major haemorrhage,89,2.63
+13,Competing fatal condition in the report,Ischaemic heart disease,80,2.36
+13,Competing fatal condition in the report,Pulmonary embolism,66,1.95
+13,Competing fatal condition in the report,Stroke,55,1.62
+13,Competing fatal condition in the report,Injury/external cause,49,1.45
+13,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,47,1.39
+13,Underlying disease / confounding by indication,IPF / interstitial lung disease,46,1.36
+13,Underlying disease / confounding by indication,COPD,41,1.21
+13,Underlying disease / confounding by indication,Liver cirrhosis / varices,36,1.06
+13,Underlying disease / confounding by indication,HLH,33,0.97
+13,Underlying disease / confounding by indication,Drug given for the event / critical illness,21,0.62
+13,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,8,0.24
+13,Underlying disease / confounding by indication,End-stage renal disease,5,0.15
+13,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.03
+14,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,3026,93.63
+14,Competing fatal condition in the report,Pneumonia,580,17.95
+14,Competing fatal condition in the report,Sepsis/serious infection,345,10.67
+14,Competing fatal condition in the report,Major haemorrhage,197,6.1
+14,Underlying disease / confounding by indication,COPD,168,5.2
+14,Underlying disease / confounding by indication,Solid/unspecified cancer,143,4.42
+14,Competing fatal condition in the report,Ischaemic heart disease,132,4.08
+14,Competing fatal condition in the report,Organ failure,67,2.07
+14,Competing fatal condition in the report,Injury/external cause,64,1.98
+14,Underlying disease / confounding by indication,IPF / interstitial lung disease,44,1.36
+14,Competing fatal condition in the report,Pulmonary embolism,44,1.36
+14,Competing fatal condition in the report,Stroke,44,1.36
+14,Underlying disease / confounding by indication,Heart failure (indication),39,1.21
+14,Competing fatal condition in the report,COVID-19,34,1.05
+14,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,30,0.93
+14,Underlying disease / confounding by indication,Haematological malignancy,22,0.68
+14,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,13,0.4
+14,Competing fatal condition in the report,Other acute fatal event,12,0.37
+14,Underlying disease / confounding by indication,Drug given for the event / critical illness,4,0.12
+14,"Alcohol, illicit drug or toxic substance",Illicit drug,4,0.12
+14,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,3,0.09
+14,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.06
+15,Other drug with the same risk (other class),Immunosuppressant/biologic,534,17.3
+15,Other drug with the same risk (other class),Systemic corticosteroid,347,11.24
+15,Underlying disease / confounding by indication,Solid/unspecified cancer,195,6.32
+15,Competing fatal condition in the report,Heart failure/cardiomyopathy,99,3.21
+15,Underlying disease / confounding by indication,COPD,98,3.17
+15,Competing fatal condition in the report,Ischaemic heart disease,84,2.72
+15,Competing fatal condition in the report,Stroke,64,2.07
+15,Competing fatal condition in the report,Other acute fatal event,54,1.75
+15,Competing fatal condition in the report,Major haemorrhage,50,1.62
+15,Other drug with the same risk (other class),Chemotherapy/antineoplastic,38,1.23
+15,Underlying disease / confounding by indication,Haematological malignancy,35,1.13
+15,Underlying disease / confounding by indication,Liver cirrhosis / varices,31,1.0
+15,Competing fatal condition in the report,Injury/external cause,31,1.0
+15,Competing fatal condition in the report,Pulmonary embolism,31,1.0
+15,Underlying disease / confounding by indication,Transplant / HIV,30,0.97
+15,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,19,0.62
+15,Underlying disease / confounding by indication,IPF / interstitial lung disease,13,0.42
+15,Underlying disease / confounding by indication,HLH,7,0.23
+15,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,6,0.19
+15,Underlying disease / confounding by indication,End-stage renal disease,5,0.16
+15,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,3,0.1
+15,Underlying disease / confounding by indication,Drug given for the event / critical illness,1,0.03
+15,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.03
+16,Other drug with the same risk (other class),Opioid,1785,58.28
+16,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,1509,49.27
+16,Other drug with the same risk (other class),Antidepressant,1281,41.82
+16,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,1074,35.06
+16,Other drug with the same risk (other class),Antiepileptic/gabapentinoid,839,27.39
+16,Other drug with the same risk (other class),Antipsychotic,719,23.47
+16,Other drug with the same risk (other class),Paracetamol,713,23.28
+16,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,626,20.44
+16,"Alcohol, illicit drug or toxic substance",Illicit drug,518,16.91
+16,Other drug with the same risk (other class),Cardiovascular drug,483,15.77
+16,Other drug with the same risk (other class),Sedating antihistamine,425,13.88
+16,Other drug with the same risk (other class),Z-drug/barbiturate,421,13.74
+16,"Alcohol, illicit drug or toxic substance",Alcohol,420,13.71
+16,Other drug with the same risk (other class),Stimulant,302,9.86
+16,Other drug with the same risk (other class),Muscle relaxant,257,8.39
+16,Other drug with the same risk (other class),Antidiabetic,110,3.59
+16,Competing fatal condition in the report,Ischaemic heart disease,70,2.29
+16,Other drug with the same risk (other class),Lithium,58,1.89
+16,Other drug with the same risk (other class),Other toxic drug,48,1.57
+16,Other drug with the same risk (other class),Salicylate,42,1.37
+16,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,41,1.34
+16,Competing fatal condition in the report,Pneumonia,34,1.11
+16,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),19,0.62
+16,Competing fatal condition in the report,Injury/external cause,18,0.59
+16,Competing fatal condition in the report,Other acute fatal event,17,0.56
+16,Competing fatal condition in the report,Sepsis/serious infection,15,0.49
+16,Competing fatal condition in the report,Heart failure/cardiomyopathy,12,0.39
+16,Underlying disease / confounding by indication,Haematological malignancy,5,0.16
+16,Underlying disease / confounding by indication,Solid/unspecified cancer,5,0.16
+16,Competing fatal condition in the report,Major haemorrhage,5,0.16
+16,Underlying disease / confounding by indication,End-stage renal disease,3,0.1
+16,Underlying disease / confounding by indication,Heart failure (indication),3,0.1
+16,Competing fatal condition in the report,Pulmonary embolism,3,0.1
+16,Underlying disease / confounding by indication,COPD,2,0.07
+16,Competing fatal condition in the report,COVID-19,1,0.03
+17,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,2658,89.71
+17,Competing fatal condition in the report,Pneumonia,427,14.41
+17,Competing fatal condition in the report,Sepsis/serious infection,301,10.16
+17,Competing fatal condition in the report,Major haemorrhage,199,6.72
+17,Competing fatal condition in the report,Ischaemic heart disease,142,4.79
+17,Underlying disease / confounding by indication,Solid/unspecified cancer,115,3.88
+17,Underlying disease / confounding by indication,COPD,92,3.1
+17,Underlying disease / confounding by indication,IPF / interstitial lung disease,90,3.04
+17,Competing fatal condition in the report,Organ failure,88,2.97
+17,Competing fatal condition in the report,Injury/external cause,72,2.43
+17,Competing fatal condition in the report,Stroke,46,1.55
+17,Competing fatal condition in the report,COVID-19,45,1.52
+17,Underlying disease / confounding by indication,Heart failure (indication),41,1.38
+17,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,39,1.32
+17,Competing fatal condition in the report,Pulmonary embolism,36,1.21
+17,Underlying disease / confounding by indication,Haematological malignancy,17,0.57
+17,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,11,0.37
+17,Competing fatal condition in the report,Other acute fatal event,10,0.34
+17,Underlying disease / confounding by indication,Drug given for the event / critical illness,5,0.17
+17,"Alcohol, illicit drug or toxic substance",Illicit drug,3,0.1
+17,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.07
+17,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,2,0.07
+18,Other drug with the same risk (other class),Chemotherapy/antineoplastic,1103,37.38
+18,Underlying disease / confounding by indication,Haematological malignancy,1027,34.8
+18,Other drug with the same risk (other class),Systemic corticosteroid,864,29.28
+18,Other drug with the same risk (other class),Immunosuppressant/biologic,671,22.74
+18,Underlying disease / confounding by indication,Transplant / HIV,176,5.96
+18,Competing fatal condition in the report,Other acute fatal event,124,4.2
+18,Underlying disease / confounding by indication,Solid/unspecified cancer,123,4.17
+18,Competing fatal condition in the report,Heart failure/cardiomyopathy,97,3.29
+18,Competing fatal condition in the report,Injury/external cause,88,2.98
+18,Competing fatal condition in the report,Major haemorrhage,71,2.41
+18,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,59,2.0
+18,Competing fatal condition in the report,Stroke,48,1.63
+18,Competing fatal condition in the report,Ischaemic heart disease,44,1.49
+18,Underlying disease / confounding by indication,Liver cirrhosis / varices,42,1.42
+18,Competing fatal condition in the report,Pulmonary embolism,42,1.42
+18,Underlying disease / confounding by indication,IPF / interstitial lung disease,34,1.15
+18,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,28,0.95
+18,Underlying disease / confounding by indication,HLH,26,0.88
+18,Underlying disease / confounding by indication,Drug given for the event / critical illness,19,0.64
+18,Underlying disease / confounding by indication,COPD,9,0.3
+18,Underlying disease / confounding by indication,End-stage renal disease,8,0.27
+18,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,3,0.1
+18,"Alcohol, illicit drug or toxic substance",Illicit drug,2,0.07
+19,Other drug with the same risk (other class),Chemotherapy/antineoplastic,825,28.45
+19,Other drug with the same risk (other class),Immunosuppressant/biologic,751,25.9
+19,Other drug with the same risk (other class),Systemic corticosteroid,750,25.86
+19,Underlying disease / confounding by indication,Haematological malignancy,435,15.0
+19,Underlying disease / confounding by indication,Solid/unspecified cancer,344,11.86
+19,Underlying disease / confounding by indication,Transplant / HIV,216,7.45
+19,Competing fatal condition in the report,Major haemorrhage,99,3.41
+19,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,93,3.21
+19,Competing fatal condition in the report,Heart failure/cardiomyopathy,56,1.93
+19,Competing fatal condition in the report,Other acute fatal event,37,1.28
+19,Underlying disease / confounding by indication,COPD,35,1.21
+19,Competing fatal condition in the report,Stroke,32,1.1
+19,Competing fatal condition in the report,Ischaemic heart disease,29,1.0
+19,Underlying disease / confounding by indication,HLH,27,0.93
+19,Competing fatal condition in the report,Pulmonary embolism,23,0.79
+19,Underlying disease / confounding by indication,IPF / interstitial lung disease,18,0.62
+19,Underlying disease / confounding by indication,Liver cirrhosis / varices,16,0.55
+19,Competing fatal condition in the report,Injury/external cause,8,0.28
+19,Underlying disease / confounding by indication,End-stage renal disease,6,0.21
+19,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,5,0.17
+19,"Alcohol, illicit drug or toxic substance",Illicit drug,4,0.14
+19,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,1,0.03
+20,Other drug with the same risk (other class),Immunosuppressant/biologic,1959,68.71
+20,Other drug with the same risk (other class),Chemotherapy/antineoplastic,1633,57.28
+20,Underlying disease / confounding by indication,Haematological malignancy,1480,51.91
+20,Underlying disease / confounding by indication,Transplant / HIV,398,13.96
+20,Underlying disease / confounding by indication,Solid/unspecified cancer,139,4.88
+20,Competing fatal condition in the report,Major haemorrhage,123,4.31
+20,Competing fatal condition in the report,Other acute fatal event,119,4.17
+20,Competing fatal condition in the report,Heart failure/cardiomyopathy,103,3.61
+20,Underlying disease / confounding by indication,Drug given for the event / critical illness,94,3.3
+20,Underlying disease / confounding by indication,HLH,78,2.74
+20,Competing fatal condition in the report,Stroke,51,1.79
+20,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,45,1.58
+20,Competing fatal condition in the report,Ischaemic heart disease,37,1.3
+20,Underlying disease / confounding by indication,IPF / interstitial lung disease,31,1.09
+20,Underlying disease / confounding by indication,COPD,28,0.98
+20,Competing fatal condition in the report,Pulmonary embolism,27,0.95
+20,Competing fatal condition in the report,Injury/external cause,24,0.84
+20,Underlying disease / confounding by indication,Liver cirrhosis / varices,11,0.39
+20,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,9,0.32
+20,Underlying disease / confounding by indication,End-stage renal disease,8,0.28
+20,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.07
+20,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.04
+21,Underlying disease / confounding by indication,Solid/unspecified cancer,113,3.99
+21,Competing fatal condition in the report,Sepsis/serious infection,106,3.74
+21,Competing fatal condition in the report,Pneumonia,69,2.44
+21,Competing fatal condition in the report,Other acute fatal event,61,2.15
+21,Competing fatal condition in the report,Injury/external cause,39,1.38
+21,Competing fatal condition in the report,Ischaemic heart disease,25,0.88
+21,Underlying disease / confounding by indication,Liver cirrhosis / varices,19,0.67
+21,Competing fatal condition in the report,Major haemorrhage,19,0.67
+21,Competing fatal condition in the report,Stroke,19,0.67
+21,Competing fatal condition in the report,Respiratory failure,18,0.64
+21,Competing fatal condition in the report,COVID-19,15,0.53
+21,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,11,0.39
+21,Competing fatal condition in the report,Heart failure/cardiomyopathy,10,0.35
+21,Underlying disease / confounding by indication,COPD,9,0.32
+21,Competing fatal condition in the report,Organ failure,9,0.32
+21,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,8,0.28
+21,Underlying disease / confounding by indication,Haematological malignancy,6,0.21
+21,Underlying disease / confounding by indication,Transplant / HIV,4,0.14
+21,Competing fatal condition in the report,Pulmonary embolism,4,0.14
+21,Underlying disease / confounding by indication,End-stage renal disease,2,0.07
+21,Underlying disease / confounding by indication,IPF / interstitial lung disease,1,0.04
+21,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,1,0.04
+22,Underlying disease / confounding by indication,Solid/unspecified cancer,188,6.75
+22,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,177,6.36
+22,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,174,6.25
+22,"Alcohol, illicit drug or toxic substance",Illicit drug,82,2.94
+22,Competing fatal condition in the report,Sepsis/serious infection,78,2.8
+22,Competing fatal condition in the report,Pneumonia,55,1.97
+22,Competing fatal condition in the report,Injury/external cause,40,1.44
+22,"Alcohol, illicit drug or toxic substance",Alcohol,38,1.36
+22,Competing fatal condition in the report,Major haemorrhage,36,1.29
+22,Competing fatal condition in the report,Respiratory failure,25,0.9
+22,Competing fatal condition in the report,Heart failure/cardiomyopathy,24,0.86
+22,Competing fatal condition in the report,Ischaemic heart disease,21,0.75
+22,Underlying disease / confounding by indication,COPD,18,0.65
+22,Competing fatal condition in the report,Other acute fatal event,16,0.57
+22,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,14,0.5
+22,Underlying disease / confounding by indication,Haematological malignancy,13,0.47
+22,Competing fatal condition in the report,Pulmonary embolism,13,0.47
+22,Competing fatal condition in the report,Organ failure,11,0.39
+22,Competing fatal condition in the report,Stroke,11,0.39
+22,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,7,0.25
+22,Underlying disease / confounding by indication,Transplant / HIV,7,0.25
+22,Underlying disease / confounding by indication,Liver cirrhosis / varices,6,0.22
+22,Competing fatal condition in the report,COVID-19,6,0.22
+22,Underlying disease / confounding by indication,IPF / interstitial lung disease,4,0.14
+22,Underlying disease / confounding by indication,End-stage renal disease,2,0.07
+23,Underlying disease / confounding by indication,Haematological malignancy,336,12.19
+23,Competing fatal condition in the report,Sepsis/serious infection,275,9.97
+23,Competing fatal condition in the report,Pneumonia,270,9.79
+23,Competing fatal condition in the report,Other acute fatal event,162,5.88
+23,Underlying disease / confounding by indication,Solid/unspecified cancer,109,3.95
+23,Competing fatal condition in the report,Injury/external cause,87,3.16
+23,Competing fatal condition in the report,COVID-19,48,1.74
+23,Competing fatal condition in the report,Major haemorrhage,39,1.41
+23,Competing fatal condition in the report,Respiratory failure,37,1.34
+23,Underlying disease / confounding by indication,Liver cirrhosis / varices,34,1.23
+23,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,32,1.16
+23,Competing fatal condition in the report,Heart failure/cardiomyopathy,31,1.12
+23,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,27,0.98
+23,Competing fatal condition in the report,Ischaemic heart disease,21,0.76
+23,Competing fatal condition in the report,Stroke,20,0.73
+23,Underlying disease / confounding by indication,Transplant / HIV,18,0.65
+23,Competing fatal condition in the report,Pulmonary embolism,15,0.54
+23,Competing fatal condition in the report,Organ failure,12,0.44
+23,Underlying disease / confounding by indication,IPF / interstitial lung disease,6,0.22
+23,Underlying disease / confounding by indication,COPD,4,0.15
+23,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,3,0.11
+23,Underlying disease / confounding by indication,End-stage renal disease,1,0.04
+23,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.04
+24,Competing fatal condition in the report,Sepsis/serious infection,129,4.74
+24,Competing fatal condition in the report,Pneumonia,110,4.04
+24,Underlying disease / confounding by indication,Solid/unspecified cancer,96,3.53
+24,Competing fatal condition in the report,Other acute fatal event,61,2.24
+24,Competing fatal condition in the report,Injury/external cause,37,1.36
+24,Competing fatal condition in the report,Pulmonary embolism,32,1.18
+24,Underlying disease / confounding by indication,Liver cirrhosis / varices,24,0.88
+24,Competing fatal condition in the report,Stroke,23,0.85
+24,Underlying disease / confounding by indication,COPD,19,0.7
+24,Competing fatal condition in the report,Ischaemic heart disease,18,0.66
+24,Competing fatal condition in the report,COVID-19,17,0.62
+24,Competing fatal condition in the report,Organ failure,17,0.62
+24,Competing fatal condition in the report,Major haemorrhage,16,0.59
+24,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,14,0.51
+24,Competing fatal condition in the report,Respiratory failure,14,0.51
+24,Underlying disease / confounding by indication,Haematological malignancy,10,0.37
+24,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,10,0.37
+24,Competing fatal condition in the report,Heart failure/cardiomyopathy,9,0.33
+24,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,6,0.22
+24,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,4,0.15
+24,Underlying disease / confounding by indication,End-stage renal disease,2,0.07
+24,Underlying disease / confounding by indication,IPF / interstitial lung disease,1,0.04
+24,Underlying disease / confounding by indication,Transplant / HIV,1,0.04
+25,Other drug with the same risk (other class),Anticoagulant,2421,92.26
+25,Other drug with the same risk (other class),Antiplatelet,579,22.07
+25,Other drug with the same risk (other class),SSRI/SNRI,177,6.75
+25,Other drug with the same risk (other class),NSAID,169,6.44
+25,Competing fatal condition in the report,Stroke,116,4.42
+25,Other drug with the same risk (other class),Systemic corticosteroid,82,3.12
+25,Competing fatal condition in the report,Heart failure/cardiomyopathy,81,3.09
+25,Competing fatal condition in the report,Sepsis/serious infection,81,3.09
+25,Competing fatal condition in the report,Pneumonia,68,2.59
+25,Underlying disease / confounding by indication,Solid/unspecified cancer,59,2.25
+25,Underlying disease / confounding by indication,Peptic ulcer disease,29,1.11
+25,Underlying disease / confounding by indication,Haematological malignancy,22,0.84
+25,Other drug with the same risk (other class),Thrombolytic,18,0.69
+25,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,17,0.65
+25,Competing fatal condition in the report,Injury/external cause,12,0.46
+25,Competing fatal condition in the report,Pulmonary embolism,12,0.46
+25,Underlying disease / confounding by indication,End-stage renal disease,5,0.19
+25,"Alcohol, illicit drug or toxic substance",Illicit drug,5,0.19
+25,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,4,0.15
+25,"Alcohol, illicit drug or toxic substance",Alcohol,3,0.11
+25,Underlying disease / confounding by indication,Liver cirrhosis / varices,2,0.08
+25,Competing fatal condition in the report,COVID-19,2,0.08
+26,Other drug with the same risk (other class),Chemotherapy/antineoplastic,2191,84.76
+26,Other drug with the same risk (other class),Immunosuppressant/biologic,1820,70.41
+26,Underlying disease / confounding by indication,Haematological malignancy,1793,69.36
+26,Other drug with the same risk (other class),Systemic corticosteroid,1662,64.29
+26,Underlying disease / confounding by indication,Transplant / HIV,462,17.87
+26,Underlying disease / confounding by indication,Solid/unspecified cancer,251,9.71
+26,Competing fatal condition in the report,Heart failure/cardiomyopathy,111,4.29
+26,Competing fatal condition in the report,Major haemorrhage,99,3.83
+26,Competing fatal condition in the report,Other acute fatal event,81,3.13
+26,Underlying disease / confounding by indication,HLH,62,2.4
+26,Competing fatal condition in the report,Stroke,48,1.86
+26,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,42,1.62
+26,Competing fatal condition in the report,Ischaemic heart disease,42,1.62
+26,Competing fatal condition in the report,Pulmonary embolism,27,1.04
+26,Underlying disease / confounding by indication,IPF / interstitial lung disease,21,0.81
+26,Competing fatal condition in the report,Injury/external cause,21,0.81
+26,Underlying disease / confounding by indication,End-stage renal disease,9,0.35
+26,"Alcohol, illicit drug or toxic substance",Illicit drug,7,0.27
+26,Underlying disease / confounding by indication,COPD,6,0.23
+26,Underlying disease / confounding by indication,Drug given for the event / critical illness,4,0.15
+26,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,4,0.15
+26,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,3,0.12
+26,Underlying disease / confounding by indication,Liver cirrhosis / varices,2,0.08
+27,Competing fatal condition in the report,Sepsis/serious infection,162,6.34
+27,Competing fatal condition in the report,Pneumonia,133,5.2
+27,Underlying disease / confounding by indication,Solid/unspecified cancer,86,3.36
+27,Competing fatal condition in the report,Ischaemic heart disease,56,2.19
+27,Competing fatal condition in the report,Other acute fatal event,50,1.96
+27,Competing fatal condition in the report,Injury/external cause,40,1.56
+27,Competing fatal condition in the report,Respiratory failure,30,1.17
+27,Competing fatal condition in the report,COVID-19,29,1.13
+27,Competing fatal condition in the report,Major haemorrhage,25,0.98
+27,Competing fatal condition in the report,Organ failure,25,0.98
+27,Competing fatal condition in the report,Stroke,24,0.94
+27,Competing fatal condition in the report,Heart failure/cardiomyopathy,22,0.86
+27,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,21,0.82
+27,Underlying disease / confounding by indication,Liver cirrhosis / varices,20,0.78
+27,Competing fatal condition in the report,Pulmonary embolism,11,0.43
+27,Underlying disease / confounding by indication,COPD,10,0.39
+27,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,10,0.39
+27,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,8,0.31
+27,Underlying disease / confounding by indication,End-stage renal disease,5,0.2
+27,Underlying disease / confounding by indication,Haematological malignancy,3,0.12
+27,Underlying disease / confounding by indication,IPF / interstitial lung disease,3,0.12
+27,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.08
+27,"Alcohol, illicit drug or toxic substance",Illicit drug,2,0.08
+27,Underlying disease / confounding by indication,Transplant / HIV,1,0.04
+28,Other drug with the same risk (other class),Immunosuppressant/biologic,1617,63.46
+28,Other drug with the same risk (other class),Chemotherapy/antineoplastic,1133,44.47
+28,Underlying disease / confounding by indication,Haematological malignancy,916,35.95
+28,Underlying disease / confounding by indication,Transplant / HIV,464,18.21
+28,Underlying disease / confounding by indication,HLH,276,10.83
+28,Underlying disease / confounding by indication,Drug given for the event / critical illness,190,7.46
+28,Competing fatal condition in the report,Major haemorrhage,175,6.87
+28,Underlying disease / confounding by indication,Solid/unspecified cancer,116,4.55
+28,Competing fatal condition in the report,Other acute fatal event,104,4.08
+28,Competing fatal condition in the report,Heart failure/cardiomyopathy,68,2.67
+28,Competing fatal condition in the report,Stroke,56,2.2
+28,Competing fatal condition in the report,Ischaemic heart disease,49,1.92
+28,Competing fatal condition in the report,Pulmonary embolism,49,1.92
+28,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,30,1.18
+28,Underlying disease / confounding by indication,COPD,27,1.06
+28,Underlying disease / confounding by indication,IPF / interstitial lung disease,19,0.75
+28,Underlying disease / confounding by indication,Liver cirrhosis / varices,19,0.75
+28,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,15,0.59
+28,Competing fatal condition in the report,Injury/external cause,4,0.16
+28,Underlying disease / confounding by indication,End-stage renal disease,3,0.12
+28,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.08
+28,"Suicide, overdose or multi-drug poisoning",Drug taken as the means (indication),1,0.04
+28,"Alcohol, illicit drug or toxic substance",Illicit drug,1,0.04
+29,Underlying disease / confounding by indication,Solid/unspecified cancer,1646,64.98
+29,Underlying disease / confounding by indication,IPF / interstitial lung disease,800,31.58
+29,Competing fatal condition in the report,Pneumonia,300,11.84
+29,Competing fatal condition in the report,Sepsis/serious infection,257,10.15
+29,Competing fatal condition in the report,Major haemorrhage,170,6.71
+29,Competing fatal condition in the report,Respiratory failure,128,5.05
+29,Competing fatal condition in the report,Organ failure,76,3.0
+29,Competing fatal condition in the report,Heart failure/cardiomyopathy,74,2.92
+29,Competing fatal condition in the report,Ischaemic heart disease,59,2.33
+29,Competing fatal condition in the report,Pulmonary embolism,58,2.29
+29,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,52,2.05
+29,Competing fatal condition in the report,COVID-19,49,1.93
+29,Competing fatal condition in the report,Other acute fatal event,44,1.74
+29,Competing fatal condition in the report,Stroke,42,1.66
+29,Underlying disease / confounding by indication,COPD,36,1.42
+29,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,32,1.26
+29,Underlying disease / confounding by indication,Liver cirrhosis / varices,28,1.11
+29,Competing fatal condition in the report,Injury/external cause,26,1.03
+29,Underlying disease / confounding by indication,Haematological malignancy,24,0.95
+29,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,12,0.47
+29,Underlying disease / confounding by indication,Transplant / HIV,8,0.32
+29,Underlying disease / confounding by indication,End-stage renal disease,4,0.16
+29,"Alcohol, illicit drug or toxic substance",Illicit drug,4,0.16
+29,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,2,0.08
+29,"Alcohol, illicit drug or toxic substance",Non-medicinal toxin,1,0.04
+30,Underlying disease / confounding by indication,Solid/unspecified cancer,117,4.62
+30,"Alcohol, illicit drug or toxic substance",Substance misuse/dependence,73,2.88
+30,"Suicide, overdose or multi-drug poisoning",Toxicity to various agents / overdose,60,2.37
+30,Competing fatal condition in the report,Sepsis/serious infection,49,1.94
+30,Competing fatal condition in the report,Pneumonia,30,1.18
+30,"Alcohol, illicit drug or toxic substance",Illicit drug,17,0.67
+30,Competing fatal condition in the report,Injury/external cause,17,0.67
+30,Competing fatal condition in the report,Pulmonary embolism,16,0.63
+30,Competing fatal condition in the report,Ischaemic heart disease,15,0.59
+30,"Suicide, overdose or multi-drug poisoning",Suicide / suicide attempt,14,0.55
+30,Underlying disease / confounding by indication,IPF / interstitial lung disease,13,0.51
+30,Competing fatal condition in the report,Respiratory failure,10,0.39
+30,Underlying disease / confounding by indication,COPD,9,0.36
+30,Competing fatal condition in the report,Other acute fatal event,9,0.36
+30,Competing fatal condition in the report,Major haemorrhage,7,0.28
+30,Competing fatal condition in the report,Organ failure,7,0.28
+30,Underlying disease / confounding by indication,End-stage renal disease,4,0.16
+30,Underlying disease / confounding by indication,Haematological malignancy,3,0.12
+30,Underlying disease / confounding by indication,Transplant / HIV,3,0.12
+30,"Alcohol, illicit drug or toxic substance",Alcohol,3,0.12
+30,Competing fatal condition in the report,Heart failure/cardiomyopathy,3,0.12
+30,Competing fatal condition in the report,Stroke,3,0.12
+30,Competing fatal condition in the report,COVID-19,2,0.08
+30,Underlying disease / confounding by indication,Liver cirrhosis / varices,1,0.04
+30,Underlying disease / confounding by indication,Pulmonary (arterial) hypertension,1,0.04

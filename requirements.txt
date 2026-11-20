@@ -1,0 +1,12 @@
+# Python >= 3.10. The published run used Python 3.13 on Google Colab.
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+pyarrow>=14
+openpyxl>=3.1
+requests>=2.31        # only to query RxNav/RxClass again (CFG.ATC_FROM_API = True)
+python-docx>=1.1      # Table 1 export to Word
+jupyterlab>=4
+jupytext>=1.16        # optional: sync notebook 02 with scripts/02_alternative_explanations.py

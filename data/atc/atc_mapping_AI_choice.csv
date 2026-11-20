@@ -1,0 +1,301 @@
+AI,ATC_CODE,ATC_CLASS,N_LEVEL4,ALL_LEVEL4,CHANGED_BY_COMBINATION_RULE
+OXYCODONE,N02AA,Natural opium alkaloids,2,N02AA;N02AJ,False
+FENTANYL,N01AH,Opioid anesthetics,2,N01AH;N02AB,False
+MORPHINE,N02AA,Natural opium alkaloids,1,N02AA,False
+LENALIDOMIDE,L04AX,Other immunosuppressants,1,L04AX,False
+ACETAMINOPHEN\HYDROCODONE,N02BE,Anilides,2,N02BE;R05DA,False
+ACETAMINOPHEN\OXYCODONE,N02AA,Natural opium alkaloids,2,N02AA;N02BE,False
+ACETAMINOPHEN,N02BE,Anilides,2,N02AJ;N02BE,True
+RITUXIMAB,L01FA,CD20 (Clusters of Differentiation 20) inhibitors,1,L01FA,False
+HYDROMORPHONE,N02AA,Natural opium alkaloids,1,N02AA,False
+APIXABAN,B01AF,Direct factor Xa inhibitors,1,B01AF,False
+RANITIDINE,A02BA,H2-receptor antagonists,1,A02BA,False
+BUPRENORPHINE,N02AE,Oripavine derivatives,2,N02AE;N07BC,False
+CYCLOPHOSPHAMIDE,L01AA,Nitrogen mustard analogues,1,L01AA,False
+HYDROCODONE,R05DA,Opium alkaloids and derivatives,2,N02AJ;R05DA,True
+NIVOLUMAB,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,2,L01FF;L01FY,False
+PREDNISONE,A07EA,Corticosteroids acting locally,2,A07EA;H02AB,False
+OXYMORPHONE,N02AA,Natural opium alkaloids,1,N02AA,False
+DEXAMETHASONE,A01AC,Corticosteroids for local oral treatment,11,A01AC;C05AA;D07AB;D07XB;D10AA;H02AB;R01AD;S01BA;S01CB;S02BA;S03BA,False
+ADALIMUMAB,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,L04AB,False
+METHOTREXATE,L01BA,Folic acid analogues,2,L01BA;L04AX,False
+CALCIUM CHLORIDE\DEXTROSE\MAGNESIUM CHLORIDE\SODIUM CHLORIDE\SODIUM LACTATE,,,0,,False
+ASPIRIN\OXYCODONE,A01AD,Other agents for local oral treatment,4,A01AD;B01AC;N02AA;N02BA,False
+TAPENTADOL,N02AX,Other opioids,1,N02AX,False
+RIVAROXABAN,B01AF,Direct factor Xa inhibitors,1,B01AF,False
+DENOSUMAB,M05BX,Other drugs affecting bone structure and mineralization,1,M05BX,False
+BEVACIZUMAB,L01FG,VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors,2,L01FG;S01LA,False
+PEMBROLIZUMAB,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,1,L01FF,False
+VENETOCLAX,L01XX,Other antineoplastic agents,1,L01XX,False
+TACROLIMUS,D11AH,"Agents for dermatitis, excluding corticosteroids",2,D11AH;L04AD,False
+ALCOHOL,D08AX,Other antiseptics and disinfectants,3,D08AX;V03AB;V03AZ,False
+MYCOPHENOLATE MOFETIL,,,0,,False
+SACUBITRIL\VALSARTAN,C09CA,"Angiotensin II receptor blockers (ARBs), plain",2,C09CA;C09DX,False
+CLOZAPINE,N05AH,"Diazepines, oxazepines, thiazepines and oxepines",1,N05AH,False
+DOXORUBICIN,L01DB,Anthracyclines and related substances,1,L01DB,False
+TRAMADOL,N02AX,Other opioids,2,N02AJ;N02AX,True
+ALPRAZOLAM,N05BA,Benzodiazepine derivatives,1,N05BA,False
+VINCRISTINE,L01CA,Vinca alkaloids and analogues,1,L01CA,False
+CARBIDOPA\LEVODOPA,N04BA,Dopa and dopa derivatives,1,N04BA,False
+METHYLPREDNISOLONE,D07AA,"Corticosteroids, weak (group I)",4,D07AA;D07AC;D10AA;H02AB,False
+QUETIAPINE,N05AH,"Diazepines, oxazepines, thiazepines and oxepines",1,N05AH,False
+PIMAVANSERIN,N05AX,Other antipsychotics,1,N05AX,False
+PREDNISOLONE,A01AC,Corticosteroids for local oral treatment,11,A01AC;A07EA;C05AA;D07AA;D07XA;H02AB;R01AD;S01BA;S01CB;S02BA;S03BA,False
+OSIMERTINIB,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors,1,L01EB,False
+IMATINIB,L01EA,BCR-ABL tyrosine kinase inhibitors,1,L01EA,False
+ASPIRIN,A01AD,Other agents for local oral treatment,4,A01AD;B01AC;N02AJ;N02BA,False
+CARBOPLATIN,L01XA,Platinum compounds,1,L01XA,False
+POMALIDOMIDE,L04AX,Other immunosuppressants,1,L04AX,False
+IBRUTINIB,L01EL,Bruton's tyrosine kinase (BTK) inhibitors,1,L01EL,False
+DARBEPOETIN ALFA,B03XA,Other antianemic preparations,1,B03XA,False
+LEUPROLIDE,L02AE,Gonadotropin releasing hormone analogues,1,L02AE,False
+PACLITAXEL,L01CD,Taxanes,1,L01CD,False
+METFORMIN,A10BA,Biguanides,2,A10BA;A10BD,False
+ETOPOSIDE,L01CB,Podophyllotoxin derivatives,1,L01CB,False
+PALBOCICLIB,L01EF,Cyclin-dependent kinase (CDK) inhibitors,1,L01EF,False
+GABAPENTIN,N02BF,Gabapentinoids,1,N02BF,False
+RUXOLITINIB,D11AH,"Agents for dermatitis, excluding corticosteroids",2,D11AH;L01EJ,False
+DIAZEPAM,N05BA,Benzodiazepine derivatives,1,N05BA,False
+ETANERCEPT,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,L04AB,False
+AMLODIPINE,C08CA,Dihydropyridine derivatives,6,C08CA;C09BB;C09DB;C09DX;C09XA;C10BX,False
+PANTOPRAZOLE,A02BC,Proton pump inhibitors,1,A02BC,False
+TOCILIZUMAB,L04AC,Interleukin inhibitors,1,L04AC,False
+METHADONE,N07BC,Drugs used in opioid dependence,1,N07BC,False
+AMBRISENTAN,C02KX,Antihypertensives for pulmonary arterial hypertension,1,C02KX,False
+MACITENTAN,C02KX,Antihypertensives for pulmonary arterial hypertension,1,C02KX,False
+DIPHENHYDRAMINE,D04AA,Antihistamines for topical use,3,D04AA;M01AE;R06AA,False
+PREGABALIN,N02BF,Gabapentinoids,1,N02BF,False
+CYCLOSPORINE,L04AD,Calcineurin inhibitors,2,L04AD;S01XA,False
+ATEZOLIZUMAB,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,1,L01FF,False
+ENZALUTAMIDE,L02BB,Anti-androgens,1,L02BB,False
+PIRFENIDONE,L04AX,Other immunosuppressants,1,L04AX,False
+CYTARABINE,L01BC,Pyrimidine analogues,2,L01BC;L01XY,False
+TREPROSTINIL,B01AC,Platelet aggregation inhibitors excl. heparin,1,B01AC,False
+CAPECITABINE,L01BC,Pyrimidine analogues,1,L01BC,False
+BUPROPION,A08AA,Centrally acting antiobesity products,2,A08AA;N06AX,False
+TOFACITINIB,L04AF,Janus-associated kinase (JAK) inhibitors,1,L04AF,False
+AFLIBERCEPT,L01XX,Other antineoplastic agents,2,L01XX;S01LA,False
+INFLIXIMAB,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,L04AB,False
+ABATACEPT,L04AA,Selective immunosuppressants,1,L04AA,False
+IPILIMUMAB,L01FX,Other monoclonal antibodies and antibody drug conjugates,1,L01FX,False
+CISPLATIN,L01XA,Platinum compounds,1,L01XA,False
+EVEROLIMUS,L01EG,Mammalian target of rapamycin (mTOR) kinase inhibitors,2,L01EG;L04AH,False
+CLONAZEPAM,N03AE,Benzodiazepine derivatives,1,N03AE,False
+CITALOPRAM,N06AB,Selective serotonin reuptake inhibitors,1,N06AB,False
+COCAINE,N01BC,Esters of benzoic acid,4,N01BC;R02AD;S01HA;S02DA,False
+SECUKINUMAB,L04AC,Interleukin inhibitors,1,L04AC,False
+VENLAFAXINE,N06AX,Other antidepressants,1,N06AX,False
+DICLOFENAC,D11AX,Other dermatologicals,4,D11AX;M01AB;M02AA;S01BC,False
+BORTEZOMIB,L01XG,Proteasome inhibitors,1,L01XG,False
+GEMCITABINE,L01BC,Pyrimidine analogues,1,L01BC,False
+HYDROXYCHLOROQUINE,P01BA,Aminoquinolines,1,P01BA,False
+ABIRATERONE,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors,2,L01XK;L02BX,False
+LANSOPRAZOLE,A02BC,Proton pump inhibitors,1,A02BC,False
+IBUPROFEN,C01EB,Other cardiac preparations,6,C01EB;G02CC;M01AE;M02AA;N02AJ;R02AX,False
+FLUOROURACIL,L01BC,Pyrimidine analogues,1,L01BC,False
+LAMOTRIGINE,N03AX,Other antiepileptics,1,N03AX,False
+SERTRALINE,N06AB,Selective serotonin reuptake inhibitors,1,N06AB,False
+AZACITIDINE,L01BC,Pyrimidine analogues,1,L01BC,False
+METHAMPHETAMINE,N06BA,Centrally acting sympathomimetics,1,N06BA,False
+METOPROLOL,C07AB,"Beta blocking agents, selective",2,C07AB;C07FB,False
+OXALIPLATIN,L01XA,Platinum compounds,1,L01XA,False
+FLUDARABINE,L01BB,Purine analogues,1,L01BB,False
+DOCETAXEL,L01CD,Taxanes,1,L01CD,False
+NINTEDANIB,L01EX,Other protein kinase inhibitors,1,L01EX,False
+LORAZEPAM,N05BA,Benzodiazepine derivatives,1,N05BA,False
+FUROSEMIDE,C03CA,"Sulfonamides, plain",2,C03CA;C03CB,False
+SULFAMETHOXAZOLE\TRIMETHOPRIM,J01EA,Trimethoprim and derivatives,3,J01EA;J01EC;J01EE,False
+TRAZODONE,N06AX,Other antidepressants,1,N06AX,False
+DURVALUMAB,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,1,L01FF,False
+CALCIUM CHLORIDE\ICODEXTRIN\MAGNESIUM CHLORIDE\SODIUM CHLORIDE\SODIUM LACTATE,,,0,,False
+UNSPECIFIED INGREDIENT,,,0,,False
+NAPROXEN,G02CC,Antiinflammatory products for vaginal administration,4,G02CC;M01AE;M02AA;N02CC,False
+HYDROCORTISONE,A01AC,Corticosteroids for local oral treatment,11,A01AC;A07EA;C05AA;D07AA;D07AB;D07AC;D07XA;H02AB;S01BA;S01CB;S02BA,False
+LEFLUNOMIDE,L04AK,Dihydroorotate dehydrogenase (DHODH) inhibitors,1,L04AK,False
+ESOMEPRAZOLE MAGNESIUM,A02BC,Proton pump inhibitors,1,A02BC,False
+CERTOLIZUMAB PEGOL,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,L04AB,False
+CODEINE,R05DA,Opium alkaloids and derivatives,2,N02AJ;R05DA,True
+FLUOXETINE,N06AB,Selective serotonin reuptake inhibitors,1,N06AB,False
+OLAPARIB,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors,1,L01XK,False
+SUNITINIB MALATE,L01EX,Other protein kinase inhibitors,1,L01EX,False
+TRASTUZUMAB,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors,1,L01FD,False
+CETIRIZINE,R06AE,Piperazine derivatives,2,R06AE;S01GX,False
+HUMAN IMMUNOGLOBULIN G,,,0,,False
+ERLOTINIB,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors,1,L01EB,False
+ZOLPIDEM,N05CF,Benzodiazepine related drugs,1,N05CF,False
+FOLIC ACID,B03BB,Folic acid and derivatives,3,B03AD;B03BB;V04CX,True
+GOLIMUMAB,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,L04AB,False
+OLANZAPINE,N05AH,"Diazepines, oxazepines, thiazepines and oxepines",1,N05AH,False
+RIOCIGUAT,C02KX,Antihypertensives for pulmonary arterial hypertension,1,C02KX,False
+VANCOMYCIN,A07AA,Antibiotics,3,A07AA;J01XA;S01AA,False
+MIRTAZAPINE,N06AX,Other antidepressants,1,N06AX,False
+APREMILAST,L04AA,Selective immunosuppressants,1,L04AA,False
+ALENDRONATE,M05BA,Bisphosphonates,1,M05BA,False
+RIFAXIMIN,A07AA,Antibiotics,2,A07AA;D06AX,False
+DABIGATRAN ETEXILATE,B01AE,Direct thrombin inhibitors,1,B01AE,False
+PAZOPANIB,L01EX,Other protein kinase inhibitors,1,L01EX,False
+OMEPRAZOLE,A02BC,Proton pump inhibitors,2,A02BC;A02BD,False
+CLOPIDOGREL BISULFATE,B01AC,Platelet aggregation inhibitors excl. heparin,1,B01AC,False
+CELECOXIB,C08CA,Dihydropyridine derivatives,4,C08CA;L01XX;M01AH;N02AJ,False
+SILDENAFIL,G04BE,Drugs used in erectile dysfunction,1,G04BE,False
+BOSENTAN,C02KX,Antihypertensives for pulmonary arterial hypertension,1,C02KX,False
+ZOLEDRONIC ACID,M05BA,Bisphosphonates,1,M05BA,False
+USTEKINUMAB,L04AC,Interleukin inhibitors,1,L04AC,False
+LEVOTHYROXINE,H03AA,Thyroid hormones,1,H03AA,False
+AZATHIOPRINE,L04AX,Other immunosuppressants,1,L04AX,False
+AMPHOTERICIN B,A01AB,Antiinfectives and antiseptics for local oral treatment,4,A01AB;A07AA;G01AA;J02AA,False
+LENVATINIB,L01EX,Other protein kinase inhibitors,1,L01EX,False
+ETANERCEPT-SZZS,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors,1,L04AB,False
+IXAZOMIB,L01XG,Proteasome inhibitors,1,L01XG,False
+DIAMORPHINE,N07BC,Drugs used in opioid dependence,1,N07BC,False
+OCTREOTIDE,H01CB,Somatostatin and analogues,1,H01CB,False
+SULFASALAZINE,A07EC,Aminosalicylic acid and similar agents,1,A07EC,False
+DAPAGLIFLOZIN,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors,2,A10BD;A10BK,True
+RIBOCICLIB,L01EF,Cyclin-dependent kinase (CDK) inhibitors,1,L01EF,False
+OMEPRAZOLE MAGNESIUM,A02BC,Proton pump inhibitors,1,A02BC,False
+WARFARIN,B01AA,Vitamin K antagonists,1,B01AA,False
+DILTIAZEM,C05AE,Muscle relaxants,2,C05AE;C08DB,False
+ECULIZUMAB,L04AJ,Complement inhibitors,1,L04AJ,False
+AMITRIPTYLINE,N06AA,Non-selective monoamine reuptake inhibitors,1,N06AA,False
+IRINOTECAN,L01CE,Topoisomerase 1 (TOP1) inhibitors,1,L01CE,False
+LEVETIRACETAM,N03AX,Other antiepileptics,1,N03AX,False
+CABOZANTINIB S-MALATE,L01EX,Other protein kinase inhibitors,1,L01EX,False
+LISINOPRIL,C09AA,"ACE inhibitors, plain",1,C09AA,False
+DESOXIMETASONE,D07AC,"Corticosteroids, potent (group III)",2,D07AC;D07XC,False
+PSEUDOEPHEDRINE,R01BA,Sympathomimetics,1,R01BA,False
+NILOTINIB,L01EA,BCR-ABL tyrosine kinase inhibitors,1,L01EA,False
+TIPIRACIL\TRIFLURIDINE,S01AD,Antivirals,1,S01AD,False
+DARATUMUMAB,L01FC,CD38 (Clusters of Differentiation 38) inhibitors,1,L01FC,False
+PARICALCITOL,H05BX,Other anti-parathyroid agents,1,H05BX,False
+DABRAFENIB,L01EC,B-Raf serine-threonine kinase (BRAF) inhibitors,1,L01EC,False
+RAMIPRIL,C09AA,"ACE inhibitors, plain",2,C09AA;C09BB,False
+RISPERIDONE,N05AX,Other antipsychotics,1,N05AX,False
+MEROPENEM,J01DH,Carbapenems,1,J01DH,False
+PEMETREXED,L01BA,Folic acid analogues,1,L01BA,False
+HYDROXYZINE,N05BB,Diphenylmethane derivatives,1,N05BB,False
+DULOXETINE,N06AX,Other antidepressants,1,N06AX,False
+BENDAMUSTINE,L01AA,Nitrogen mustard analogues,1,L01AA,False
+VORICONAZOLE,J02AC,Triazole and tetrazole derivatives,1,J02AC,False
+TRAMETINIB DIMETHYL SULFOXIDE,L01EE,Mitogen-activated protein kinase (MEK) inhibitors,1,L01EE,False
+VEDOLIZUMAB,L04AG,Monoclonal antibodies,1,L04AG,False
+ARIPIPRAZOLE,N05AX,Other antipsychotics,1,N05AX,False
+SELEXIPAG,B01AC,Platelet aggregation inhibitors excl. heparin,1,B01AC,False
+AMIODARONE,C01BD,"Antiarrhythmics, class III",1,C01BD,False
+CORTISONE,H02AB,Glucocorticoids,2,H02AB;S01BA,False
+DAPAGLIFLOZIN PROPANEDIOL,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors,1,A10BK,False
+PHTHALYLSULFATHIAZOLE,A07AB,Sulfonamides,1,A07AB,False
+CYCLOBENZAPRINE,M03BX,Other centrally acting agents,1,M03BX,False
+TAFAMIDIS,N07XX,Other nervous system drugs,1,N07XX,False
+ESCITALOPRAM OXALATE,N06AB,Selective serotonin reuptake inhibitors,1,N06AB,False
+INTERFERON BETA-1A,L03AB,Interferons,1,L03AB,False
+TADALAFIL,C02KX,Antihypertensives for pulmonary arterial hypertension,3,C02KX;G04BE;G04CB,False
+TOPIRAMATE,A08AA,Centrally acting antiobesity products,2,A08AA;N03AX,False
+ACETAMINOPHEN\CODEINE,N02AJ,Opioids in combination with non-opioid analgesics,3,N02AJ;N02BE;R05DA,False
+MEPOLIZUMAB,R03DX,Other systemic drugs for obstructive airway diseases,1,R03DX,False
+PROPRANOLOL,C07AA,"Beta blocking agents, non-selective",1,C07AA,False
+CHOLECALCIFEROL,A11CC,Vitamin D and analogues,1,A11CC,False
+CARFILZOMIB,L01XG,Proteasome inhibitors,1,L01XG,False
+PIPERACILLIN\TAZOBACTAM,J01CA,Penicillins with extended spectrum,2,J01CA;J01CG,False
+ELTROMBOPAG OLAMINE,B02BX,Other systemic hemostatics,1,B02BX,False
+ALENDRONIC ACID,M05BA,Bisphosphonates,1,M05BA,False
+DICLOFENAC POTASSIUM,D11AX,Other dermatologicals,4,D11AX;M01AB;M02AA;S01BC,False
+ENOXAPARIN,B01AB,Heparin group,1,B01AB,False
+CALCIUM CARBONATE,A02AC,Calcium compounds,2,A02AC;A12AA,False
+ROSIGLITAZONE,A10BG,Thiazolidinediones,2,A10BD;A10BG,True
+IFOSFAMIDE,L01AA,Nitrogen mustard analogues,1,L01AA,False
+AMPHETAMINE,N06BA,Centrally acting sympathomimetics,1,N06BA,False
+ALBUTEROL,R03AC,Selective beta-2-adrenoreceptor agonists,2,R03AC;R03CC,False
+MELPHALAN,L01AA,Nitrogen mustard analogues,1,L01AA,False
+FILGRASTIM,L03AA,Colony stimulating factors,1,L03AA,False
+FULVESTRANT,L02BA,Anti-estrogens,1,L02BA,False
+ATORVASTATIN,C10AA,HMG CoA reductase inhibitors,3,C10AA;C10BA;C10BX,False
+CEFTRIAXONE,J01DD,Third-generation cephalosporins,1,J01DD,False
+CANNABIS SATIVA SUBSP INDICA TOP,,,0,,False
+LETROZOLE,L02BG,Aromatase inhibitors,1,L02BG,False
+BUDESONIDE\FORMOTEROL,A07EA,Corticosteroids acting locally,7,A07EA;D07AC;R01AD;R03AC;R03AK;R03BA;R03CC,False
+TEMOZOLOMIDE,L01AX,Other alkylating agents,1,L01AX,False
+DEXTROMETHORPHAN\QUINIDINE,C01BA,"Antiarrhythmics, class Ia",2,C01BA;R05DA,False
+LINEZOLID,J01XX,Other antibacterials,1,J01XX,False
+PAROXETINE,N06AB,Selective serotonin reuptake inhibitors,1,N06AB,False
+AXITINIB,L01EK,Vascular endothelial growth factor receptor (VEGFR) tyrosine kinase inhibitors,1,L01EK,False
+CRIZOTINIB,L01ED,Anaplastic lymphoma kinase (ALK) inhibitors,1,L01ED,False
+ASCORBIC ACID,A11GA,"Ascorbic acid (vitamin C), plain",3,A11GA;G01AD;S01XA,False
+OXAZEPAM,N05BA,Benzodiazepine derivatives,1,N05BA,False
+NATALIZUMAB,L04AG,Monoclonal antibodies,1,L04AG,False
+PONATINIB,L01EA,BCR-ABL tyrosine kinase inhibitors,1,L01EA,False
+BUSULFAN,L01AB,Alkyl sulfonates,1,L01AB,False
+CHLORHEXIDINE GLUCONATE,A01AB,Antiinfectives and antiseptics for local oral treatment,8,A01AB;B05CA;D08AC;D09AA;R02AA;S01AX;S02AA;S03AA,False
+HEPARIN,B01AB,Heparin group,3,B01AB;C05BA;S01XA,False
+BACLOFEN,M03BX,Other centrally acting agents,1,M03BX,False
+DEXLANSOPRAZOLE,A02BC,Proton pump inhibitors,1,A02BC,False
+FLUMETHASONE PIVALATE,D07AB,"Corticosteroids, moderately potent (group II)",2,D07AB;D07XB,False
+MYCOPHENOLIC ACID,L04AA,Selective immunosuppressants,1,L04AA,False
+TICAGRELOR,B01AC,Platelet aggregation inhibitors excl. heparin,1,B01AC,False
+BISOPROLOL,C07AB,"Beta blocking agents, selective",1,C07AB,False
+THALIDOMIDE,L04AX,Other immunosuppressants,1,L04AX,False
+UPADACITINIB,L04AF,Janus-associated kinase (JAK) inhibitors,1,L04AF,False
+LEVOFLOXACIN,J01MA,Fluoroquinolones,2,J01MA;S01AE,False
+REMDESIVIR,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors,1,J05AB,False
+AZITHROMYCIN,J01FA,Macrolides,2,J01FA;S01AA,False
+CETIRIZINE\PSEUDOEPHEDRINE,R01BA,Sympathomimetics,3,R01BA;R06AE;S01GX,False
+SIMVASTATIN,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors,3,A10BH;C10AA;C10BA,False
+ZOPICLONE,N05CF,Benzodiazepine related drugs,1,N05CF,False
+RISANKIZUMAB-RZAA,L04AC,Interleukin inhibitors,1,L04AC,False
+ALLOPURINOL,M04AA,Preparations inhibiting uric acid production,1,M04AA,False
+CIPROFLOXACIN,J01MA,Fluoroquinolones,4,J01MA;S01AE;S02AA;S03AA,False
+ONDANSETRON,A04AA,Serotonin (5HT3) antagonists,1,A04AA,False
+DASATINIB,L01EA,BCR-ABL tyrosine kinase inhibitors,1,L01EA,False
+EPOPROSTENOL,B01AC,Platelet aggregation inhibitors excl. heparin,1,B01AC,False
+VERAPAMIL,C08DA,Phenylalkylamine derivatives,2,C08DA;C09BB,False
+FLUCONAZOLE,D01AC,Imidazole and triazole derivatives,2,D01AC;J02AC,False
+VALPROIC ACID,N03AG,Fatty acid derivatives,1,N03AG,False
+DROXIDOPA,C01CA,Adrenergic and dopaminergic agents,1,C01CA,False
+RANIBIZUMAB,S01LA,Antineovascularisation agents,1,S01LA,False
+CLONIDINE,C02AC,Imidazoline receptor agonists,3,C02AC;N02CX;S01EA,False
+TEMAZEPAM,N05CD,Benzodiazepine derivatives,1,N05CD,False
+AXICABTAGENE CILOLEUCEL,L01XL,Antineoplastic cell and gene therapy,1,L01XL,False
+PANCRELIPASE AMYLASE\PANCRELIPASE LIPASE\PANCRELIPASE PROTEASE,,,0,,False
+ALTEPLASE,B01AD,Enzymes,2,B01AD;S01XA,False
+OXYCODONE TEREPHTHALATE,N02AA,Natural opium alkaloids,1,N02AA,False
+ACALABRUTINIB,L01EL,Bruton's tyrosine kinase (BTK) inhibitors,1,L01EL,False
+LAPINE T-LYMPHOCYTE IMMUNE GLOBULIN,L04AA,Selective immunosuppressants,1,L04AA,False
+ERENUMAB-AOOE,N02CD,Calcitonin gene-related peptide (CGRP) antagonists,1,N02CD,False
+METRONIDAZOLE,A01AB,Antiinfectives and antiseptics for local oral treatment,7,A01AB;A02BD;D06BX;G01AF;J01RA;J01XD;P01AB,False
+FLUTICASONE\UMECLIDINIUM BROMIDE\VILANTEROL TRIFENATATE,,,0,,False
+FAM-TRASTUZUMAB DERUXTECAN-NXKI,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors,1,L01FD,False
+CARVEDILOL,C07AG,Alpha and beta blocking agents,1,C07AG,False
+CANDESARTAN,C09CA,"Angiotensin II receptor blockers (ARBs), plain",1,C09CA,False
+ISOPROPYL ALCOHOL,D08AX,Other antiseptics and disinfectants,1,D08AX,False
+LEUCOVORIN,V03AF,Detoxifying agents for antineoplastic treatment,1,V03AF,False
+SORAFENIB,L01EX,Other protein kinase inhibitors,1,L01EX,False
+TRIAMCINOLONE ACETONIDE,A01AC,Corticosteroids for local oral treatment,8,A01AC;C05AA;D07AB;D07XB;H02AB;R01AD;R03BA;S01BA,False
+SARILUMAB,L04AC,Interleukin inhibitors,1,L04AC,False
+CALCIUM GLUBIONATE,A12AA,Calcium,1,A12AA,False
+DEFERASIROX,V03AC,Iron chelating agents,1,V03AC,False
+RIVASTIGMINE,N06DA,Anticholinesterases,1,N06DA,False
+DAUNORUBICIN,L01DB,Anthracyclines and related substances,2,L01DB;L01XY,False
+HYDROCHLOROTHIAZIDE,C03AA,"Thiazides, plain",3,C03AA;C09DX;C09XA,False
+PERTUZUMAB,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors,1,L01FD,False
+AMIKACIN,D06AX,Other antibiotics for topical use,3,D06AX;J01GB;S01AA,False
+DOMPERIDONE,A03FA,Propulsives,1,A03FA,False
+PEGFILGRASTIM,L03AA,Colony stimulating factors,1,L03AA,False
+SITAGLIPTIN,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors,2,A10BD;A10BH,True
+INSULIN GLARGINE,A10AE,"Insulins and analogues for injection, long-acting",1,A10AE,False
+RIBAVIRIN,J05AP,Antivirals for treatment of HCV infections,1,J05AP,False
+ACYCLOVIR,D06BB,Antivirals,3,D06BB;J05AB;S01AD,False
+MESALAMINE,A07EC,Aminosalicylic acid and similar agents,1,A07EC,False
+CINACALCET,H05BX,Other anti-parathyroid agents,1,H05BX,False
+CARBAMAZEPINE,N03AF,Carboxamide derivatives,1,N03AF,False
+NOREPINEPHRINE,C01CA,Adrenergic and dopaminergic agents,1,C01CA,False
+PATIROMER,,,0,,False
+DICLOFENAC DIETHYLAMINE,D11AX,Other dermatologicals,4,D11AX;M01AB;M02AA;S01BC,False
+CETUXIMAB,L01FE,EGFR (Epidermal Growth Factor Receptor) inhibitors,1,L01FE,False
+TIOTROPIUM BROMIDE,R03BB,Anticholinergics,1,R03BB,False
+MIDAZOLAM,N05CD,Benzodiazepine derivatives,1,N05CD,False
+ILOPROST,B01AC,Platelet aggregation inhibitors excl. heparin,1,B01AC,False
+LACOSAMIDE,N03AX,Other antiepileptics,1,N03AX,False
+OBINUTUZUMAB,L01FA,CD20 (Clusters of Differentiation 20) inhibitors,1,L01FA,False
+FLUTICASONE\SALMETEROL XINAFOATE,,,0,,False
+PROPOFOL,N01AX,Other general anesthetics,1,N01AX,False
+CHLORHEXIDINE GLUCONATE\ISOPROPYL ALCOHOL,A01AB,Antiinfectives and antiseptics for local oral treatment,9,A01AB;B05CA;D08AC;D08AX;D09AA;R02AA;S01AX;S02AA;S03AA,False
+BRENTUXIMAB VEDOTIN,L01FX,Other monoclonal antibodies and antibody drug conjugates,1,L01FX,False

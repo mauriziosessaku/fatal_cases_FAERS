@@ -1,0 +1,20 @@
+# FAERS input files and intermediate / regenerated outputs
+data/faers_fatal/
+work/
+*.parquet
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+Fig5b_validation_key.xlsx

@@ -1,0 +1,31 @@
+rank,ATC_CLASS,PT,n_cases,main,S1_without_otherdrug,S2_otherdrug_suspects_only,S3_stricter_nonattributable,S4_no_nonattributable_rule,S5_assessable_only
+1,Benzodiazepine derivatives,COMPLETED SUICIDE,11587,97.27,49.81,97.13,97.27,97.27,99.81
+2,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors,MALIGNANT NEOPLASM PROGRESSION,11249,100.0,100.0,100.0,100.0,100.0,100.0
+3,Anilides,COMPLETED SUICIDE,9262,91.78,52.39,91.77,91.78,91.78,99.87
+4,Selective serotonin reuptake inhibitors,COMPLETED SUICIDE,9249,96.81,58.89,96.29,96.81,96.81,98.94
+5,Other antidepressants,COMPLETED SUICIDE,8225,95.76,55.76,95.06,95.76,95.76,99.46
+6,Natural opium alkaloids,COMPLETED SUICIDE,6570,95.45,54.57,95.34,95.45,95.45,99.63
+7,"Diazepines, oxazepines, thiazepines and oxepines",COMPLETED SUICIDE,6191,95.49,60.18,94.99,95.49,95.49,98.9
+8,Direct factor Xa inhibitors,GASTROINTESTINAL HAEMORRHAGE,5104,62.46,15.26,59.38,62.46,62.46,66.69
+9,Systemic corticosteroids (A01AC),PNEUMONIA,3839,96.98,89.14,96.64,96.98,96.98,97.1
+10,Natural opium alkaloids,PAIN,3801,98.37,98.37,98.37,97.45,91.63,98.45
+11,Other protein kinase inhibitors,MALIGNANT NEOPLASM PROGRESSION,3714,100.0,100.0,100.0,100.0,100.0,100.0
+12,Other immunosuppressants,PNEUMONIA,3708,98.0,93.77,97.36,98.0,98.0,98.51
+13,CD20 (Clusters of Differentiation 20) inhibitors,PNEUMONIA,3387,96.04,84.09,93.06,96.04,96.04,96.19
+14,Antihypertensives for pulmonary arterial hypertension,DYSPNOEA,3232,95.88,95.88,95.88,95.88,95.88,96.81
+15,Tumor necrosis factor alpha (TNF-alpha) inhibitors,PNEUMONIA,3087,78.91,66.93,72.56,78.91,78.91,79.71
+16,Benzodiazepine derivatives,CARDIO-RESPIRATORY ARREST,3063,99.15,84.75,98.92,99.15,99.15,99.77
+17,Platelet aggregation inhibitors excl. heparin,DYSPNOEA,2963,96.93,96.93,96.93,96.93,96.93,97.22
+18,CD20 (Clusters of Differentiation 20) inhibitors,INFECTION,2951,97.66,92.65,96.41,97.66,97.66,97.79
+19,Folic acid analogues,PNEUMONIA,2900,97.45,85.93,96.45,97.45,97.45,97.45
+20,Systemic corticosteroids (A01AC),SEPSIS,2851,94.28,81.41,93.51,94.28,94.28,94.58
+21,Tumor necrosis factor alpha (TNF-alpha) inhibitors,FATIGUE,2831,97.24,97.24,97.24,96.93,88.13,97.31
+22,Natural opium alkaloids,VOMITING,2785,97.74,97.74,97.74,97.24,88.8,97.74
+23,CD20 (Clusters of Differentiation 20) inhibitors,FATIGUE,2757,96.7,96.7,96.7,96.48,88.43,96.77
+24,Tumor necrosis factor alpha (TNF-alpha) inhibitors,PAIN,2721,94.97,94.97,94.97,93.31,85.08,95.1
+25,Aspirin (A01AD),GASTROINTESTINAL HAEMORRHAGE,2624,99.12,15.89,97.71,99.12,99.12,99.2
+26,Nitrogen mustard analogues,SEPSIS,2585,99.73,90.6,99.65,99.73,99.73,99.73
+27,Tumor necrosis factor alpha (TNF-alpha) inhibitors,MALAISE,2556,93.27,93.27,93.27,93.04,85.88,93.75
+28,Systemic corticosteroids (A01AC),MULTIPLE ORGAN DYSFUNCTION SYNDROME,2548,92.58,79.4,92.27,92.03,90.89,92.66
+29,Other protein kinase inhibitors,DIARRHOEA,2533,96.88,96.88,96.88,96.88,96.88,97.42
+30,Natural opium alkaloids,FATIGUE,2532,98.34,98.34,98.34,97.99,90.36,98.34

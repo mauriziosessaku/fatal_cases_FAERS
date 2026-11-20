@@ -1,0 +1,49 @@
+{
+  "run_started_utc": "2026-11-20T15:37:13+00:00",
+  "ruleset_version": "1.0",
+  "ruleset_sha256": "a8253155c20142aaa9d671893691bb7d6a76f6c2ce56fa1e28252c155eb32981",
+  "params": {
+    "mega_alone_suspects": 20,
+    "mega_min_suspects": 10,
+    "mega_min_pts": 20,
+    "validation_n_per_pair": 10,
+    "validation_seed": 20261118
+  },
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "pyarrow": "26.0.1",
+  "n_pairs": 30,
+  "n_case_pair_rows": 133405,
+  "n_distinct_icsrs": 84980,
+  "tests": {
+    "rule_controls": "102/102",
+    "synthetic_cases": "13/13"
+  },
+  "input_sha256": {
+    "Fig5_30x30_top30_pairs_cases.csv": "be931aa621d893fe786263b1907c0b951d23d39cb12c0ffa9defca1a574965da",
+    "Fig5_30x30_top30_pairs.csv": "de0eccea3422d0b62f0d99af7bf868469939339f4e318667d05a6f32465ba702",
+    "reac_fatal.parquet": "4ef82dad73f16821c5e3ff881bae4e25becfe3ebe64dc47e55dd68bbc7e1627f",
+    "drug_fatal.parquet": "4b1b82b565a34ab442908880692088c86474ae2c6f9a9f9a2b3b750d39babb15",
+    "indi_fatal.parquet": "e85d5647965d9588b67ce3f5ac6e140e71b1dd68c81ef3875bca5485d1b09f5d"
+  },
+  "summary_sha256": "9f9185624356b41249e34cf9f6b78d99302cf298991160c0cd3c0135537cee00",
+  "outputs": [
+    "Fig5b_S1_shared_deaths_heatmap.pdf",
+    "Fig5b_S1_shared_deaths_heatmap.png",
+    "Fig5b_TableS_manuscript.csv",
+    "Fig5b_alternative_causes_cases_evidence.csv.gz",
+    "Fig5b_alternative_causes_pairs01-10.pdf",
+    "Fig5b_alternative_causes_pairs01-10.png",
+    "Fig5b_alternative_causes_pairs11-20.pdf",
+    "Fig5b_alternative_causes_pairs11-20.png",
+    "Fig5b_alternative_causes_pairs21-30.pdf",
+    "Fig5b_alternative_causes_pairs21-30.png",
+    "Fig5b_alternative_causes_reproducible.xlsx",
+    "Fig5b_alternative_causes_summary.csv",
+    "Fig5b_main_dotplot.pdf",
+    "Fig5b_main_dotplot.png",
+    "Fig5b_validation_form.xlsx",
+    "Fig5b_validation_key.xlsx"
+  ]
+}

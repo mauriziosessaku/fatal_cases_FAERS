@@ -1,0 +1,71 @@
+class,setting,label,n,pct,n_total
+Nitrogen mustard analogues,off_label_use,Off-label use,661,23.41480694296847,2823
+Nitrogen mustard analogues,suicide_self_harm,Suicide / self-harm,1,0.035423308537017355,2823
+Nitrogen mustard analogues,medication_error,Medication error,7,0.2479631597591215,2823
+Nitrogen mustard analogues,accidental_exposure,Accidental exposure,0,0.0,2823
+Nitrogen mustard analogues,abuse_misuse,Abuse / misuse,4,0.14169323414806942,2823
+Nitrogen mustard analogues,unspecified_overdose,Unspecified overdose,33,1.1689691817215728,2823
+Nitrogen mustard analogues,spontaneous_unspecified,No exposure-circumstance term,2117,74.99114417286575,2823
+Systemic corticosteroids (A01AC),off_label_use,Off-label use,439,19.739208633093526,2224
+Systemic corticosteroids (A01AC),suicide_self_harm,Suicide / self-harm,9,0.40467625899280574,2224
+Systemic corticosteroids (A01AC),medication_error,Medication error,2,0.08992805755395683,2224
+Systemic corticosteroids (A01AC),accidental_exposure,Accidental exposure,1,0.044964028776978415,2224
+Systemic corticosteroids (A01AC),abuse_misuse,Abuse / misuse,14,0.6294964028776978,2224
+Systemic corticosteroids (A01AC),unspecified_overdose,Unspecified overdose,16,0.7194244604316546,2224
+Systemic corticosteroids (A01AC),spontaneous_unspecified,No exposure-circumstance term,1743,78.37230215827338,2224
+Folic acid analogues,off_label_use,Off-label use,392,17.826284674852207,2199
+Folic acid analogues,suicide_self_harm,Suicide / self-harm,0,0.0,2199
+Folic acid analogues,medication_error,Medication error,8,0.36380172805820826,2199
+Folic acid analogues,accidental_exposure,Accidental exposure,0,0.0,2199
+Folic acid analogues,abuse_misuse,Abuse / misuse,1,0.04547521600727603,2199
+Folic acid analogues,unspecified_overdose,Unspecified overdose,44,2.0009095043201457,2199
+Folic acid analogues,spontaneous_unspecified,No exposure-circumstance term,1754,79.76352887676217,2199
+Vinca alkaloids and analogues,off_label_use,Off-label use,330,16.14481409001957,2044
+Vinca alkaloids and analogues,suicide_self_harm,Suicide / self-harm,0,0.0,2044
+Vinca alkaloids and analogues,medication_error,Medication error,5,0.2446183953033268,2044
+Vinca alkaloids and analogues,accidental_exposure,Accidental exposure,0,0.0,2044
+Vinca alkaloids and analogues,abuse_misuse,Abuse / misuse,2,0.09784735812133072,2044
+Vinca alkaloids and analogues,unspecified_overdose,Unspecified overdose,33,1.614481409001957,2044
+Vinca alkaloids and analogues,spontaneous_unspecified,No exposure-circumstance term,1674,81.89823874755382,2044
+Podophyllotoxin derivatives,off_label_use,Off-label use,430,24.59954233409611,1748
+Podophyllotoxin derivatives,suicide_self_harm,Suicide / self-harm,0,0.0,1748
+Podophyllotoxin derivatives,medication_error,Medication error,3,0.17162471395881007,1748
+Podophyllotoxin derivatives,accidental_exposure,Accidental exposure,0,0.0,1748
+Podophyllotoxin derivatives,abuse_misuse,Abuse / misuse,1,0.057208237986270026,1748
+Podophyllotoxin derivatives,unspecified_overdose,Unspecified overdose,12,0.6864988558352403,1748
+Podophyllotoxin derivatives,spontaneous_unspecified,No exposure-circumstance term,1302,74.48512585812357,1748
+Anthracyclines and related substances,off_label_use,Off-label use,276,16.974169741697416,1626
+Anthracyclines and related substances,suicide_self_harm,Suicide / self-harm,0,0.0,1626
+Anthracyclines and related substances,medication_error,Medication error,13,0.7995079950799509,1626
+Anthracyclines and related substances,accidental_exposure,Accidental exposure,0,0.0,1626
+Anthracyclines and related substances,abuse_misuse,Abuse / misuse,1,0.06150061500615006,1626
+Anthracyclines and related substances,unspecified_overdose,Unspecified overdose,23,1.4145141451414514,1626
+Anthracyclines and related substances,spontaneous_unspecified,No exposure-circumstance term,1313,80.75030750307504,1626
+Pyrimidine analogues,off_label_use,Off-label use,226,14.477898782831518,1561
+Pyrimidine analogues,suicide_self_harm,Suicide / self-harm,0,0.0,1561
+Pyrimidine analogues,medication_error,Medication error,10,0.6406149903907752,1561
+Pyrimidine analogues,accidental_exposure,Accidental exposure,0,0.0,1561
+Pyrimidine analogues,abuse_misuse,Abuse / misuse,0,0.0,1561
+Pyrimidine analogues,unspecified_overdose,Unspecified overdose,21,1.345291479820628,1561
+Pyrimidine analogues,spontaneous_unspecified,No exposure-circumstance term,1304,83.53619474695708,1561
+Calcineurin inhibitors,off_label_use,Off-label use,375,27.922561429635145,1343
+Calcineurin inhibitors,suicide_self_harm,Suicide / self-harm,1,0.07446016381236038,1343
+Calcineurin inhibitors,medication_error,Medication error,4,0.29784065524944153,1343
+Calcineurin inhibitors,accidental_exposure,Accidental exposure,0,0.0,1343
+Calcineurin inhibitors,abuse_misuse,Abuse / misuse,4,0.29784065524944153,1343
+Calcineurin inhibitors,unspecified_overdose,Unspecified overdose,16,1.1913626209977661,1343
+Calcineurin inhibitors,spontaneous_unspecified,No exposure-circumstance term,943,70.21593447505585,1343
+Tacrolimus and ruxolitinib (D11AH),off_label_use,Off-label use,402,30.044843049327355,1338
+Tacrolimus and ruxolitinib (D11AH),suicide_self_harm,Suicide / self-harm,0,0.0,1338
+Tacrolimus and ruxolitinib (D11AH),medication_error,Medication error,6,0.4484304932735426,1338
+Tacrolimus and ruxolitinib (D11AH),accidental_exposure,Accidental exposure,0,0.0,1338
+Tacrolimus and ruxolitinib (D11AH),abuse_misuse,Abuse / misuse,4,0.29895366218236175,1338
+Tacrolimus and ruxolitinib (D11AH),unspecified_overdose,Unspecified overdose,27,2.0179372197309418,1338
+Tacrolimus and ruxolitinib (D11AH),spontaneous_unspecified,No exposure-circumstance term,899,67.1898355754858,1338
+Methylprednisolone (D07AA),off_label_use,Off-label use,363,28.763866877971473,1262
+Methylprednisolone (D07AA),suicide_self_harm,Suicide / self-harm,0,0.0,1262
+Methylprednisolone (D07AA),medication_error,Medication error,3,0.23771790808240886,1262
+Methylprednisolone (D07AA),accidental_exposure,Accidental exposure,1,0.07923930269413629,1262
+Methylprednisolone (D07AA),abuse_misuse,Abuse / misuse,3,0.23771790808240886,1262
+Methylprednisolone (D07AA),unspecified_overdose,Unspecified overdose,6,0.4754358161648177,1262
+Methylprednisolone (D07AA),spontaneous_unspecified,No exposure-circumstance term,886,70.20602218700475,1262
