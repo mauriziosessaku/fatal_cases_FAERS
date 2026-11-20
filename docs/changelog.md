@@ -11,8 +11,8 @@
   no longer defines suicide or self-harm. The residual category is renamed "No exposure-circumstance term".
 * **New analysis.** Alternative or contributing explanations for death in the 30 most frequent class–event
   combinations (notebook 02), with five sensitivity analyses and a blinded validation sample.
-* **Figures.** New Figure 1 (year of first FDA receipt; reporter qualification). Compact Figure 3 (dot plot); the
-  icon arrays moved to Supplementary Figures S10–S12. Figure 4 now shows the share of each class's cases with
+* **Figures.** New Figure 1 (year of first FDA receipt; reporter qualification). Icon arrays of the alternative
+  explanations as Figures 3–5, with a compact summary as Supplementary Figure S10. Figure 6 now shows the share of each class's cases with
   polypharmacy.
 * **Table 1.** Missing values are reported for every variable.
 * **Removed.** Dose analysis (DOSE_AMT is the prescribed dose per administration, not the amount taken).

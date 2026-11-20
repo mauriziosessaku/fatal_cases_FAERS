@@ -11,12 +11,13 @@
 # %% [markdown]
 # # 02. Alternative explanations for death in the 30 most frequent drug class–event combinations (FAERS)
 #
-# **Companion notebook to:** *Reports with fatal outcomes in the FDA Adverse Event Reporting System, 2015–2026: clinical context
-# and alternative explanations for death* (Figure 3, Supplementary Figures S10–S12, Supplementary Tables S4–S5, Supplementary Data S1).
+# **Companion notebook to:** *Reports with fatal outcomes in the FDA Adverse Event Reporting System, 2015–2026: clinical
+# context and alternative explanations for death* (Figures 3–5, Supplementary Figure S10, Supplementary Tables S4–S5,
+# Supplementary Data S1).
 #
 # For each fatal individual case safety report (ICSR) behind the 30 most frequent ATC class × MedDRA PT combinations
-# (written by notebook 01), this notebook checks whether the report itself documents an explanation for the death **other than the
-# drug class → event relationship**, quantifies it per combination, and draws the compact summary figure (Figure 3) and the three icon-array figures (Supplementary Figures S10–S12).
+# (the 30 × 30 matrix of Supplementary Figure S3; case series written by notebook 01), this notebook checks whether the report itself documents an explanation for the death **other than the
+# drug class → event relationship**, quantifies it per combination, and draws the three icon-array figures (Figures 3–5) and a compact summary (Supplementary Figure S10).
 #
 # ### How to run
 # **Locally:** run notebook 01 first, then `Run all` here from the `notebooks/` folder (default paths point to the
@@ -29,7 +30,7 @@
 # ### Inputs
 # | Input | Accepted formats |
 # |---|---|
-# | The 30 case series of Figure 5 (`PAIRS_SOURCE`) | **(recommended)** `Fig5_30x30_top30_pairs_cases.csv`, written by the Figure 5 case-by-case cell of the main notebook (`Fig5_30x30_top30_pairs.csv` is read from the same folder); **or** `Fig5_30x30_top30_pairs_cases.xlsx` (sheet `Summary` + one sheet per pair); **or** a folder / `.zip` with the 30 per-pair files `01_<class>__<event>.xlsx` … `30_…` (sheets `Pair` and `Cases`) |
+# | The case series of the 30 combinations (`PAIRS_SOURCE`) | **(recommended)** `Fig5_30x30_top30_pairs_cases.csv`, written by the case-series cell of the main notebook (`Fig5_30x30_top30_pairs.csv` is read from the same folder); **or** `Fig5_30x30_top30_pairs_cases.xlsx` (sheet `Summary` + one sheet per pair); **or** a folder / `.zip` with the 30 per-pair files `01_<class>__<event>.xlsx` … `30_…` (sheets `Pair` and `Cases`) |
 # | Raw FAERS fatal reports (`RAW_SOURCE`) | folder `data/faers_fatal` (or a zip) with `reac_fatal.parquet`, `drug_fatal.parquet`, `indi_fatal.parquet` |
 #
 # ### Where the data come from (full chain)
@@ -42,17 +43,17 @@
 # | 2 | notebook 01, Part 1 | one version per CASEID (latest), age in years, filtering of DRUG / REAC / INDI / OUTC to the deduplicated reports, active-ingredient normalisation | `work/checkpoints/*_dedup.parquet`, `drug_ai.parquet` |
 # | 3 | notebook 01, Part 2 | resolution of DRUGNAME without PROD_AI, ATC level-4 mapping per ingredient (suspect drugs, PS/SS), case–class–event pairs, death setting | `atc_mapping_AI_level4.csv`, `pid_atc.parquet`, `ev_paper.parquet` |
 # | 4 | notebook 01, Part 5 – case series | class × event heatmap of distinct fatal cases (clinical PTs only); the 30 pairs with most cases; one row per case and pair with demographics, suspect drugs, events, indications | `Fig5_30x30_top30_pairs.csv`, `Fig5_30x30_top30_pairs_cases.csv` |
-# | 5 | **this notebook** | re-reads the *complete* FAERS record of each of those cases from the raw parquet (all PTs incl. overdose/abuse terms, drugs in any role, indications per drug), applies the rules, produces Figure 3, Supplementary Figures S10–S12 and the tables | Section 13 outputs |
+# | 5 | **this notebook** | re-reads the *complete* FAERS record of each of those cases from the raw parquet (all PTs incl. overdose/abuse terms, drugs in any role, indications per drug), applies the rules, produces Figures 3–5, Supplementary Figure S10 and the tables | Section 13 outputs |
 #
 # The raw parquet files of step 1 are read again in step 5 because the case files of step 4 keep only clinical PTs
 # and suspect drugs, whereas many alternative explanations sit in the excluded PTs and in concomitant drugs.
-# Cases are matched by `PRIMARYID`, so exactly the deduplicated reports of Figure 5 are assessed.
+# Cases are matched by `PRIMARYID`, so exactly the deduplicated reports of the case series are assessed.
 #
 # ### Outputs (written to `OUT_DIR`)
 # | File | Content |
 # |---|---|
-# | `Fig5b_main_dotplot.png/.pdf` | Figure 3 (compact summary) |
-# | `Fig5b_alternative_causes_pairs01-10/11-20/21-30.png/.pdf` | Supplementary Figures S10–S12 (600 dpi PNG + vector PDF) |
+# | `Fig5b_alternative_causes_pairs01-10/11-20/21-30.png/.pdf` | Figures 3–5 (600 dpi PNG + vector PDF) |
+# | `Fig5b_main_dotplot.png/.pdf` | Supplementary Figure S10 (compact summary) |
 # | `Fig5b_S1_shared_deaths_heatmap.png/.pdf` | Supplementary: deaths counted in more than one pair |
 # | `Fig5b_alternative_causes_reproducible.xlsx` | README, rules, drug lexicons, event families, tests, results, sensitivity analyses, supplementary checks, every case with its evidence |
 # | `Fig5b_TableS_manuscript.csv` | Manuscript-ready summary table |
@@ -126,7 +127,7 @@ print(f'Python {platform.python_version()} | pandas {pd.__version__} | numpy {np
 
 # %% [markdown]
 # ## 2. Configuration
-# `PAIRS_SOURCE`: the case-series file written by the Figure 5 cell of the main notebook
+# `PAIRS_SOURCE`: the case-series file written by the main notebook
 # (`Fig5_30x30_top30_pairs_cases.csv` or `.xlsx`), or a folder / `.zip` with the 30 per-pair Excel files.
 # `RAW_SOURCE`: the folder of raw fatal-report parquet files, or its `.zip` (zips are extracted once to local disk).
 # Edit the form and re-run this cell.
@@ -186,10 +187,10 @@ def resolve_source(src, name, pattern):
 
 
 def resolve_pairs_source(src):
-    """Detect the format of the Figure 5 case series: long CSV, multi-sheet workbook, or 30 per-pair files."""
+    """Detect the format of the case series: long CSV, multi-sheet workbook, or 30 per-pair files."""
     if not src or not os.path.exists(src):
         raise FileNotFoundError(f'PAIRS_SOURCE: "{src}" does not exist - point it to Fig5_30x30_top30_pairs_cases.csv '
-                                '(written by the Figure 5 cell of the main notebook) or to the per-pair files.')
+                                '(written by the main notebook) or to the per-pair files.')
     low = src.lower()
     if low.endswith('.csv'):
         summary_csv = os.path.join(os.path.dirname(src), 'Fig5_30x30_top30_pairs.csv')
@@ -441,7 +442,7 @@ DRUG_LEXICONS = {
                         'DIMENHYDRINATE', 'MECLIZINE', 'BROMPHENIRAMINE', 'CARBINOXAMINE', 'CLEMASTINE'),
         'MUSCLE_RELAX': grp('Muscle relaxant', 'CYCLOBENZAPRINE', 'CARISOPRODOL', 'BACLOFEN', 'TIZANIDINE', 'METHOCARBAMOL',
                             'METAXALONE', 'CHLORZOXAZONE', 'ORPHENADRINE'),
-        'PARACETAMOL': grp('Paracetamol', 'ACETAMINOPHEN', 'PARACETAMOL'),
+        'PARACETAMOL': grp('Acetaminophen', 'ACETAMINOPHEN', 'PARACETAMOL'),
         'SALICYLATE': grp('Salicylate', 'ASPIRIN', 'ACETYLSALICYLIC ACID', 'SALICYLIC ACID', 'SODIUM SALICYLATE'),
         'CV_TOXIC': grp('Cardiovascular drug', 'AMLODIPINE', 'VERAPAMIL', 'DILTIAZEM', 'NIFEDIPINE', 'FELODIPINE',
                         'NICARDIPINE', 'METOPROLOL', 'PROPRANOLOL', 'ATENOLOL', 'CARVEDILOL', 'BISOPROLOL', 'NEBIVOLOL',
@@ -898,7 +899,7 @@ synthetic_tests
 
 # %% [markdown]
 # ## 6. Data: the 30 case series and their full FAERS records
-# The per-pair Excel case files (exported for Figure 5) list only clinical PTs and suspect drugs; the raw parquet files give *all* PTs (overdose,
+# The per-pair Excel case files (exported by the main notebook) list only clinical PTs and suspect drugs; the raw parquet files give *all* PTs (overdose,
 # drug abuse …), drugs in any role and indications per drug. Input files are fingerprinted (SHA-256).
 
 # %%
@@ -963,7 +964,7 @@ assert len(pairs) == 30 and cases['rank'].nunique() == 30, 'expected 30 pairs'
 unknown = sorted(set(cases['PT_INDEX']) - set(EVENT_FAMILY))
 assert not unknown, f'events without an event family (add them to EVENT_FAMILY): {unknown}'
 assert (cases.groupby('rank')['PRIMARYID'].nunique().values == pairs['n_reports'].values).all(), \
-    'number of cases per pair differs from n_reports of the Figure 5 summary'
+    'number of cases per pair differs from n_reports of the case-series summary'
 IDS = set(cases['PRIMARYID'].astype(str))
 
 
@@ -1513,16 +1514,16 @@ def draw_panel(ax, srow, W, H):
     for i, ln in enumerate(wrapped):
         ax.text(0, yb + i * 0.1, ln, fontsize=5.6, color=TXT, va='top')
     ax.text(0, yb + 0.2, f"{srow['pct_also_other_class_pair']:.0f}% of these deaths are also counted under another drug "
-            f"class among the top 30 pairs", fontsize=5.4, color=MUTED, va='top', style='italic')
+            f"class among the 30 combinations", fontsize=5.4, color=MUTED, va='top', style='italic')
 
 
 def make_figure(ranks, fname, part):
     ml, mr, mt, mb, gx, gy, pw, ph = 0.3, 0.2, 0.92, 0.62, 0.3, 0.13, 3.35, 1.80
     FW, FH = ml + mr + gx + 2 * pw, mt + mb + 4 * gy + 5 * ph
     fig = plt.figure(figsize=(FW, FH))
-    fig.text(ml / FW, 1 - 0.1 / FH, f'Alternative explanations for death in the top-30 drug class\u2013event combinations ({part})',
+    fig.text(ml / FW, 1 - 0.1 / FH, f'Alternative explanations for death: ATC class\u2013event combinations {part}',
              fontsize=9, fontweight='bold', color=TXT, va='top')
-    sub = ('Each icon = 1% of the fatal ICSRs of the pair, coloured by the first applicable explanation (hierarchy: '
+    sub = ('Each icon = 1% of the fatal ICSRs of the combination, coloured by the first applicable explanation (hierarchy: '
            'highly complex report > underlying disease > suicide/overdose > alcohol/illicit > competing condition > '
            'other drug). Bars: % of ICSRs with each explanation (not mutually exclusive).')
     fig.text(ml / FW, 1 - 0.3 / FH, '\n'.join(textwrap.wrap(sub, 160)), fontsize=5.9, color=TXT2, va='top')
@@ -1538,10 +1539,10 @@ def make_figure(ranks, fname, part):
         draw_panel(ax, summary[summary['rank'] == r].iloc[0], pw, ph)
     foot = ('Explanations were derived from structured ICSR fields only (MedDRA PTs, indications, drugs in any role) with '
             f'pre-specified rules (rule set v{RULESET_VERSION}, SHA-256 {RULESET_SHA256[:12]}; see '
-            'Fig5b_alternative_causes_reproducible.xlsx). Highly complex report: \u226520 suspect ingredients, or \u226510 '
+            'Supplementary Data S1). Highly complex report: \u226520 suspect ingredients, or \u226510 '
             'suspects and \u226520 PTs. Other drug with the same risk: co-suspect or concomitant drug of another ATC-like group '
             'with a recognised risk for the event. Minimal information: index PT only and no informative indication. '
-            'FAERS 2015\u2013Q1 2026, deduplicated by CASEID.')
+            'FAERS 2015\u2013Q1 2026, one version per CASEID.')
     if any(is_relabelled(c) for c in summary.loc[summary['rank'].isin(ranks), 'ATC_CLASS']):
         foot += ' ' + RELABEL_NOTE
     fig.text(ml / FW, (mb - 0.1) / FH, '\n'.join(textwrap.wrap(foot, 172)), fontsize=5.2, color=MUTED, va='top')
@@ -1551,7 +1552,7 @@ def make_figure(ranks, fname, part):
 
 
 for a, b in [(1, 10), (11, 20), (21, 30)]:
-    make_figure(list(range(a, b + 1)), f'Fig5b_alternative_causes_pairs{a:02d}-{b:02d}', f'pairs {a}\u2013{b}')
+    make_figure(list(range(a, b + 1)), f'Fig5b_alternative_causes_pairs{a:02d}-{b:02d}', f'{a}\u2013{b}')
 print('Figures saved in', OUT_DIR, '(PNG 600 dpi + vector PDF)')
 try:
     from IPython.display import display, Image
@@ -1689,7 +1690,7 @@ print('summary SHA-256', RUN_LOG['summary_sha256'][:16], '…')
 
 # %% [markdown]
 # ## 14. Check against the published results
-# The four headline percentages of every pair are compared with the values reported in Figure 5b (embedded below).
+# The four headline percentages of every pair are compared with the published values (embedded below).
 # With the default parameters they must match to 0.01 percentage points; if you changed parameters, differences are
 # expected and are only reported. Optionally, `REFERENCE_SUMMARY` compares every numeric column with an earlier run.
 

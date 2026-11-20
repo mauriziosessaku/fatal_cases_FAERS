@@ -10,7 +10,9 @@ Event Reporting System (FAERS) from Q1 2015 to Q1 2026 (1,332,500 cases after de
 ATC class × adverse event combinations (84,980 distinct deaths), it also measures how often the report itself documents
 an alternative or contributing explanation for the death.
 
-<p align="center"><img src="docs/img/figure3.png" width="760" alt="Figure 3: share of fatal reports with at least one alternative or contributing explanation in the 30 most frequent class–event combinations"></p>
+<p align="center"><img src="docs/img/figureS10.png" width="760" alt="Supplementary Figure S10: share of fatal reports with at least one alternative or contributing explanation in the 30 most frequent class–event combinations"></p>
+
+Figures 3–5 of the paper show, for each combination, which explanations were found (example: [combinations 1–10](docs/img/figure3.png)).
 
 > **What this analysis is not:** it is not a disproportionality analysis or a causality assessment. A documented
 > alternative explanation means that another cause is recorded in the report, not that the drug did not contribute.
@@ -20,8 +22,8 @@ an alternative or contributing explanation for the death.
 
 ```
 ├── notebooks/
-│   ├── 01_descriptive_analysis.ipynb       deduplication, ATC mapping, Table 1, Figures 1, 2 and 4, Suppl. Figures S1–S9
-│   └── 02_alternative_explanations.ipynb   rule engine, Figure 3, Suppl. Figures S10–S12, Suppl. Tables S4–S5, Data S1
+│   ├── 01_descriptive_analysis.ipynb       deduplication, ATC mapping, Table 1, Figures 1, 2 and 6, Suppl. Figures S1–S9
+│   └── 02_alternative_explanations.ipynb   rule engine, Figures 3–5, Suppl. Figure S10, Suppl. Tables S4–S5, Data S1
 ├── scripts/02_alternative_explanations.py  the same notebook as a plain Python script (jupytext percent format)
 ├── data/
 │   ├── README.md                           expected input files and how they were extracted
@@ -46,7 +48,7 @@ an alternative or contributing explanation for the death.
 | 0 | external extraction (not in this repository) | FAERS quarterly ASCII files Q1 2015 – Q1 2026 → reports with outcome = death, `data/faers_fatal/*_fatal.parquet` (see `data/README.md`) |
 | 1 | `01_descriptive_analysis.ipynb`, Parts 1–2 | deduplication by CASEID, active-ingredient normalisation, ATC level-4 classes → checkpoints in `work/checkpoints/` |
 | 2 | `01_descriptive_analysis.ipynb`, Parts 3–7 | Table 1, figures, heatmaps, case series of the 30 combinations → `work/outputs/descriptive/` |
-| 3 | `02_alternative_explanations.ipynb` | case series + complete FAERS records → alternative explanations, Figure 3, Suppl. Figures S10–S12 → `work/outputs/alternative_explanations/` |
+| 3 | `02_alternative_explanations.ipynb` | case series + complete FAERS records → alternative explanations, Figures 3–5, Suppl. Figure S10 → `work/outputs/alternative_explanations/` |
 
 New runs write to `work/` (ignored by git), so the published outputs in `results/` are never overwritten.
 
