@@ -1303,12 +1303,13 @@ inclass_tbl
 # %% [markdown]
 # ## 11. Blinded validation sample for manual review
 # A stratified random sample (`validation_n_per_pair` cases per pair, fixed seed) is exported as
-# * `Fig5b_validation_form.xlsx` – what the reviewers see: the full structured ICSR, **without** the algorithm's output,
-#   and empty columns to fill (`R_alternative` = Y / N / U, `R_categories`, `R_comment`). Each reviewer fills a copy.
+# * `Fig5b_validation_form.xlsx` – what the reviewer sees: the full structured ICSR, **without** the algorithm's output,
+#   and empty columns to fill (`R_alternative` = Y / N / U, `R_categories`, `R_comment`).
 # * `Fig5b_validation_key.xlsx` – the algorithm's classification and evidence for the same cases (kept closed until review).
 #
-# `compute_agreement()` then reports inter-rater κ and, against the reviewers' reference, the algorithm's
-# sensitivity, specificity, PPV, NPV and κ with Wilson 95% CIs.
+# `compute_agreement()` then reports, against the reviewer's judgement, the algorithm's sensitivity, specificity, PPV,
+# NPV and κ (agreement between rules and reviewer) with Wilson 95% CIs. In the paper one reviewer assesses the
+# sample; a second form can be passed (`form_r2`) to add inter-rater κ.
 
 # %%
 rng = np.random.default_rng(PARAMS['validation_seed'])
@@ -1396,17 +1397,17 @@ assert abs(wilson(8, 10)[0] - 0.8) < 1e-9
 print('Agreement functions: self-test passed')
 
 # %% [markdown]
-# **How to use the validation sample.** (1) Give `Fig5b_validation_form.xlsx` to two reviewers; each fills column
-# `R_alternative (Y/N/U)` (and optionally the categories) on their own copy without opening the key.
-# (2) Upload the two filled forms and run, for example:
+# **How to use the validation sample.** (1) Give `Fig5b_validation_form.xlsx` to the reviewer, who fills column
+# `R_alternative (Y/N/U)` (and optionally the categories) without opening the key.
+# (2) Upload the filled form and run, for example:
 # ```python
-# compute_agreement(form_r1='/content/drive/.../form_reviewer1.xlsx',
-#                   form_r2='/content/drive/.../form_reviewer2.xlsx',
+# compute_agreement(form_r1='/content/drive/.../form_reviewer.xlsx',
 #                   key_path=os.path.join(OUT_DIR, 'Fig5b_validation_key.xlsx'))
 # ```
-# The output gives inter-rater κ, the list of disagreements to adjudicate, and the algorithm's sensitivity,
-# specificity, PPV, NPV and κ against the reviewers (Wilson 95% CIs). After adjudication, add a column (e.g.
-# `R_final`) to the first form and pass `reference_col='R_final'`.
+# The output gives the algorithm's sensitivity, specificity, PPV, NPV and κ against the reviewer (Wilson 95% CIs).
+# Cases marked U (cannot judge) are excluded from these statistics. With a second reviewer, also pass `form_r2`: the
+# output then adds inter-rater κ and the disagreements to adjudicate (record the final judgement in a column such as
+# `R_final` and pass `reference_col='R_final'`).
 
 # %% [markdown]
 # ## 12. Figures (3 icon-array figures, 10 pairs each)
@@ -1671,7 +1672,7 @@ with pd.ExcelWriter(os.path.join(OUT_DIR, 'Fig5b_validation_form.xlsx'), engine=
         'R_alternative: Y = yes, N = no, U = cannot judge.',
         'R_categories: 1 underlying disease/indication, 2 suicide/overdose/poisoning, 3 alcohol/illicit/toxin, '
         '4 competing fatal condition, 5 other drug with the same risk, 6 highly complex report.',
-        'Do not open Fig5b_validation_key.xlsx before finishing the review. Each reviewer works on a separate copy.']}).to_excel(
+        'Do not open Fig5b_validation_key.xlsx before finishing the review.']}).to_excel(
         xw, sheet_name='Instructions', index=False)
     form.to_excel(xw, sheet_name='Review', index=False)
 val_key.to_excel(os.path.join(OUT_DIR, 'Fig5b_validation_key.xlsx'), index=False)

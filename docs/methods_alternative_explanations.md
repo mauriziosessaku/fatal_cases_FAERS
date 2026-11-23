@@ -59,6 +59,6 @@ Figures colour each case by the first applicable category in the order `mega > c
 ## Manual validation
 
 A stratified random sample of 300 cases (10 per combination, seed 20261118) is exported without the algorithm's
-output (`validation/validation_form.xlsx`). Two reviewers assess each case independently. `compute_agreement()` in the
-notebook reports inter-rater κ and the algorithm's sensitivity, specificity, PPV, NPV and κ against the adjudicated
-reference, with Wilson 95% CIs. See `validation/README.md`.
+output (`validation/validation_form.xlsx`). One reviewer with pharmacovigilance expertise assesses each case.
+`compute_agreement()` in the notebook reports the agreement between the rules and the reviewer (Cohen's κ) and the
+rules' sensitivity, specificity, PPV and NPV against the reviewer, with Wilson 95% CIs. See `validation/README.md`.

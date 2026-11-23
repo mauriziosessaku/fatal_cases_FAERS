@@ -4,17 +4,19 @@
 its complete structured record: all PTs, indications, and drugs with their role. The algorithm's classification is
 **not** included.
 
-1. Each of two reviewers fills a separate copy:
+1. One reviewer with pharmacovigilance expertise fills the form:
    * `R_alternative (Y/N/U)`: does the report document an explanation for the death other than the drug class →
      event relationship? (Y = yes, N = no, U = cannot judge)
    * `R_categories`: optional, comma-separated: 1 underlying disease or indication, 2 suicide/overdose/poisoning,
      3 alcohol/illicit drug/toxin, 4 competing fatal condition, 5 other drug with the same risk, 6 highly complex
      report
    * `R_comment`: free text
-2. Disagreements are adjudicated. Record the final judgement in a new column, e.g. `R_final`.
-3. Run `compute_agreement()` in `notebooks/02_alternative_explanations.ipynb` (Section 11) with the filled forms and
-   `Fig5b_validation_key.xlsx`.
+2. Run `compute_agreement(form_r1=<filled form>, key_path=<Fig5b_validation_key.xlsx>)` in
+   `notebooks/02_alternative_explanations.ipynb` (Section 11). It reports the agreement between the rules and the
+   reviewer (Cohen's κ) and the rules' sensitivity, specificity, PPV and NPV against the reviewer, with Wilson 95% CIs.
+   Cases marked U are excluded from these statistics. A second reviewer's form can be added with `form_r2` to obtain
+   inter-rater κ as well.
 
 **Blinding.** The answer key is not stored in this repository. Running notebook 02 writes it to the output folder
-(`work/outputs/alternative_explanations/Fig5b_validation_key.xlsx`, ignored by git), so reviewers should not run the
-notebook or open that file before they finish.
+(`work/outputs/alternative_explanations/Fig5b_validation_key.xlsx`, ignored by git), so the reviewer should not run the
+notebook or open that file before finishing.
