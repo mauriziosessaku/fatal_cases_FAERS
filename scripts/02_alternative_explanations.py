@@ -11,13 +11,13 @@
 # %% [markdown]
 # # 02. Alternative explanations for death in the 30 most frequent drug class–event combinations (FAERS)
 #
-# **Companion notebook to:** *Reports with fatal outcomes in the FDA Adverse Event Reporting System, 2015–2026: clinical
-# context and alternative explanations for death* (Figures 3–5, Supplementary Figure S10, Supplementary Tables S4–S5,
-# Supplementary Data S1).
+# **Companion notebook to:** *Alternative explanations for death in 1.3 million fatal reports to the FDA Adverse Event Reporting System, 2015–2026*
+# (Figures 4–6, Supplementary Figure S7, Supplementary Tables S4 and S7, Supplementary Data S1).
+# The assessment of every fatal case (Figure 3) is in notebook 03, which reuses the rule set defined here.
 #
 # For each fatal individual case safety report (ICSR) behind the 30 most frequent ATC class × MedDRA PT combinations
 # (the 30 × 30 matrix of Supplementary Figure S3; case series written by notebook 01), this notebook checks whether the report itself documents an explanation for the death **other than the
-# drug class → event relationship**, quantifies it per combination, and draws the three icon-array figures (Figures 3–5) and a compact summary (Supplementary Figure S10).
+# drug class → event relationship**, quantifies it per combination, and draws the three icon-array figures (Figures 4–6) and a compact summary (Supplementary Figure S7).
 #
 # ### How to run
 # **Locally:** run notebook 01 first, then `Run all` here from the `notebooks/` folder (default paths point to the
@@ -43,7 +43,7 @@
 # | 2 | notebook 01, Part 1 | one version per CASEID (latest), age in years, filtering of DRUG / REAC / INDI / OUTC to the deduplicated reports, active-ingredient normalisation | `work/checkpoints/*_dedup.parquet`, `drug_ai.parquet` |
 # | 3 | notebook 01, Part 2 | resolution of DRUGNAME without PROD_AI, ATC level-4 mapping per ingredient (suspect drugs, PS/SS), case–class–event pairs, death setting | `atc_mapping_AI_level4.csv`, `pid_atc.parquet`, `ev_paper.parquet` |
 # | 4 | notebook 01, Part 5 – case series | class × event heatmap of distinct fatal cases (clinical PTs only); the 30 pairs with most cases; one row per case and pair with demographics, suspect drugs, events, indications | `Fig5_30x30_top30_pairs.csv`, `Fig5_30x30_top30_pairs_cases.csv` |
-# | 5 | **this notebook** | re-reads the *complete* FAERS record of each of those cases from the raw parquet (all PTs incl. overdose/abuse terms, drugs in any role, indications per drug), applies the rules, produces Figures 3–5, Supplementary Figure S10 and the tables | Section 13 outputs |
+# | 5 | **this notebook** | re-reads the *complete* FAERS record of each of those cases from the raw parquet (all PTs incl. overdose/abuse terms, drugs in any role, indications per drug), applies the rules, produces Figures 4–6, Supplementary Figure S7 and the tables | Section 13 outputs |
 #
 # The raw parquet files of step 1 are read again in step 5 because the case files of step 4 keep only clinical PTs
 # and suspect drugs, whereas many alternative explanations sit in the excluded PTs and in concomitant drugs.
@@ -52,8 +52,8 @@
 # ### Outputs (written to `OUT_DIR`)
 # | File | Content |
 # |---|---|
-# | `Fig5b_alternative_causes_pairs01-10/11-20/21-30.png/.pdf` | Figures 3–5 (600 dpi PNG + vector PDF) |
-# | `Fig5b_main_dotplot.png/.pdf` | Supplementary Figure S10 (compact summary) |
+# | `Fig5b_alternative_causes_pairs01-10/11-20/21-30.jpg/.png/.pdf` | Figures 4–6 (600 dpi JPG and PNG + vector PDF) |
+# | `Fig5b_main_dotplot.jpg/.png/.pdf` | Supplementary Figure S7 (compact summary) |
 # | `Fig5b_S1_shared_deaths_heatmap.png/.pdf` | Supplementary: deaths counted in more than one pair |
 # | `Fig5b_alternative_causes_reproducible.xlsx` | README, rules, drug lexicons, event families, tests, results, sensitivity analyses, supplementary checks, every case with its evidence |
 # | `Fig5b_TableS_manuscript.csv` | Manuscript-ready summary table |
@@ -1549,6 +1549,8 @@ def make_figure(ranks, fname, part):
     fig.text(ml / FW, (mb - 0.1) / FH, '\n'.join(textwrap.wrap(foot, 172)), fontsize=5.2, color=MUTED, va='top')
     for ext in ('png', 'pdf'):
         fig.savefig(os.path.join(OUT_DIR, f'{fname}.{ext}'), facecolor='white')
+    fig.savefig(os.path.join(OUT_DIR, f'{fname}.jpg'), facecolor='white', dpi=600,
+                pil_kwargs={'quality': 88, 'optimize': True, 'progressive': True})
     plt.close(fig)
 
 
@@ -1611,6 +1613,8 @@ def make_dotplot(fname='Fig5b_main_dotplot'):
     fig.tight_layout(rect=(0, 0.045, 1, 1))
     for ext in ('png', 'pdf'):
         fig.savefig(os.path.join(OUT_DIR, f'{fname}.{ext}'), facecolor='white', dpi=600)
+    fig.savefig(os.path.join(OUT_DIR, f'{fname}.jpg'), facecolor='white', dpi=600,
+                pil_kwargs={'quality': 88, 'optimize': True, 'progressive': True})
     plt.close(fig)
 
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0 (December 2026), second revision
+
+* **New analysis (notebook 03).** Alternative explanations for death in all 1,332,500 fatal cases, each allocated to
+  one of seven categories, with six sensitivity analyses (Figure 3, Supplementary Tables S5–S6).
+* **Removed.** Polypharmacy analysis (former Figure 6 and its tables).
+* **Figure 2.** Redrawn as a single-column chart with a common scale for all classes and the most frequent co-reported
+  clinical event of each row.
+* **Figures.** Saved as compressed JPG at 600 dpi; published outputs renamed with the paper numbering (main Figures
+  1–6, Supplementary Figures S1–S10, Supplementary Tables S1–S7 in order of citation). Former Figures 3–5 are now
+  Figures 4–6; former Supplementary Figure S10 is now S7; former Supplementary Figures S7–S9 are now S8–S10; former
+  Supplementary Table S5 is now S7.
+* **Validation.** Completed by one blinded reviewer: agreement 100% (κ = 1.00).
+
 ## 1.0.0 (November 2026), revised submission
 
 * **ATC classes.** Classes are keyed by ATC code. The 25 classes whose ATC name does not describe the drugs assigned
