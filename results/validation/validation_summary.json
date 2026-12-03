@@ -1,0 +1,41 @@
+{
+ "n_sample": 300,
+ "reviewer_Y": 278,
+ "reviewer_N": 0,
+ "reviewer_U": 22,
+ "rules_explanation": 285,
+ "rules_none": 15,
+ "n_assessed": 278,
+ "TP": 269,
+ "FP": 0,
+ "FN": 9,
+ "TN": 0,
+ "agreement": [
+  0.9676,
+  0.9396,
+  0.9829
+ ],
+ "sensitivity": [
+  0.9676,
+  0.9396,
+  0.9829
+ ],
+ "specificity": [
+  null,
+  null,
+  null
+ ],
+ "PPV": [
+  1.0,
+  0.9859,
+  1.0
+ ],
+ "NPV": [
+  0.0,
+  0.0,
+  0.2992
+ ],
+ "kappa": 0.0,
+ "agreement_U_as_disagreement": 0.8967,
+ "note": "[proportion, 95% CI low, 95% CI high]; U excluded. Kappa is not informative when the reviewer uses one answer only (no N): it is 0 by construction, and specificity is not estimable."
+}

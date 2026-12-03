@@ -1,0 +1,7 @@
+category,label,reviewer,rules,both,agreement_pct,kappa
+1,Underlying disease or indication,97,97,79,87.1,0.715
+2,"Suicide, overdose or poisoning",11,35,9,89.9,0.352
+3,"Alcohol, illicit drug or toxin",6,15,6,96.8,0.558
+4,Competing fatal condition,88,21,8,66.5,0.028
+5,Other drug with the same risk,72,123,46,62.9,0.215
+6,Highly complex report,38,83,36,82.4,0.502
