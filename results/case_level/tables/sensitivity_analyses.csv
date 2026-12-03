@@ -1,0 +1,8 @@
+,n_with_alternative,denominator,pct
+Main analysis,796709.0,1332500.0,59.8
+Competing conditions counted even when a reported drug carries the same risk,844672.0,1332500.0,63.4
+"Stricter complexity thresholds (>=30, or >=15 suspects and >=30 PTs)",797928.0,1332500.0,59.9
+Complexity rule switched off,801249.0,1332500.0,60.1
+Reports with minimal information excluded from the denominator,786789.0,1110875.0,70.8
+Underlying disease counted only when reported as a PT (indications ignored),469640.0,1332500.0,35.2
+Malignancy reported only as a reaction term not counted,743390.0,1332500.0,55.8

@@ -1,0 +1,122 @@
+lexicon,pair,n,pct_of_cat5
+Bleeding risk,Anticoagulant + Antiplatelet,7414,35.8
+Infection risk,Immunosuppressant/biologic + Systemic corticosteroid,6948,33.5
+Infection risk,Chemotherapy/antineoplastic + Systemic corticosteroid,1468,7.1
+Infection risk,Chemotherapy/antineoplastic + Immunosuppressant/biologic,1437,6.9
+Bleeding risk,Anticoagulant + SSRI/SNRI,1314,6.3
+Bleeding risk,Anticoagulant + NSAID,966,4.7
+Bleeding risk,Anticoagulant + Systemic corticosteroid,855,4.1
+Bleeding risk,Antiplatelet + SSRI/SNRI,744,3.6
+CNS depressant or toxic in overdose,Antipsychotic + Benzodiazepine,622,3.0
+CNS depressant or toxic in overdose,Antidepressant + Antipsychotic,615,3.0
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Benzodiazepine,551,2.7
+CNS depressant or toxic in overdose,Benzodiazepine + Opioid,548,2.6
+Bleeding risk,Antiplatelet + NSAID,543,2.6
+CNS depressant or toxic in overdose,Antidepressant + Benzodiazepine,491,2.4
+Bleeding risk,Antiplatelet + Systemic corticosteroid,461,2.2
+CNS depressant or toxic in overdose,Acetaminophen + Opioid,427,2.1
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Antipsychotic,411,2.0
+CNS depressant or toxic in overdose,Antidepressant + Antiepileptic/gabapentinoid,396,1.9
+CNS depressant or toxic in overdose,Antidepressant + Opioid,310,1.5
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Opioid,302,1.5
+CNS depressant or toxic in overdose,Acetaminophen + Benzodiazepine,271,1.3
+Bleeding risk,Antiplatelet + Thrombolytic,270,1.3
+CNS depressant or toxic in overdose,Antipsychotic + Opioid,234,1.1
+CNS depressant or toxic in overdose,Antidepressant + Cardiovascular drug,231,1.1
+CNS depressant or toxic in overdose,Benzodiazepine + Z-drug/barbiturate,231,1.1
+CNS depressant or toxic in overdose,Antidiabetic + Cardiovascular drug,229,1.1
+Bleeding risk,Anticoagulant + Thrombolytic,209,1.0
+CNS depressant or toxic in overdose,Antipsychotic + Cardiovascular drug,201,1.0
+Bleeding risk,NSAID + SSRI/SNRI,199,1.0
+CNS depressant or toxic in overdose,Benzodiazepine + Sedating antihistamine,198,1.0
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Cardiovascular drug,195,0.9
+CNS depressant or toxic in overdose,Benzodiazepine + Cardiovascular drug,183,0.9
+CNS depressant or toxic in overdose,Cardiovascular drug + Salicylate,176,0.8
+CNS depressant or toxic in overdose,Cardiovascular drug + Opioid,171,0.8
+CNS depressant or toxic in overdose,Antipsychotic + Z-drug/barbiturate,168,0.8
+CNS depressant or toxic in overdose,Acetaminophen + Antipsychotic,167,0.8
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Z-drug/barbiturate,166,0.8
+CNS depressant or toxic in overdose,Acetaminophen + Antiepileptic/gabapentinoid,165,0.8
+CNS depressant or toxic in overdose,Opioid + Sedating antihistamine,165,0.8
+Bleeding risk,SSRI/SNRI + Systemic corticosteroid,162,0.8
+CNS depressant or toxic in overdose,Acetaminophen + Antidepressant,160,0.8
+CNS depressant or toxic in overdose,Acetaminophen + Cardiovascular drug,160,0.8
+CNS depressant or toxic in overdose,Antipsychotic + Sedating antihistamine,150,0.7
+CNS depressant or toxic in overdose,Antidepressant + Sedating antihistamine,148,0.7
+Bleeding risk,NSAID + Systemic corticosteroid,145,0.7
+CNS depressant or toxic in overdose,Antidiabetic + Salicylate,129,0.6
+CNS depressant or toxic in overdose,Muscle relaxant + Opioid,119,0.6
+CNS depressant or toxic in overdose,Antidepressant + Z-drug/barbiturate,113,0.5
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Sedating antihistamine,109,0.5
+CNS depressant or toxic in overdose,Antidiabetic + Antiepileptic/gabapentinoid,103,0.5
+CNS depressant or toxic in overdose,Acetaminophen + Sedating antihistamine,101,0.5
+CNS depressant or toxic in overdose,Antidiabetic + Antipsychotic,97,0.5
+CNS depressant or toxic in overdose,Antidiabetic + Benzodiazepine,96,0.5
+CNS depressant or toxic in overdose,Acetaminophen + Salicylate,93,0.4
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Salicylate,92,0.4
+CNS depressant or toxic in overdose,Benzodiazepine + Muscle relaxant,92,0.4
+CNS depressant or toxic in overdose,Antipsychotic + Salicylate,91,0.4
+CNS depressant or toxic in overdose,Benzodiazepine + Salicylate,89,0.4
+CNS depressant or toxic in overdose,Antidiabetic + Opioid,84,0.4
+CNS depressant or toxic in overdose,Opioid + Z-drug/barbiturate,84,0.4
+CNS depressant or toxic in overdose,Sedating antihistamine + Z-drug/barbiturate,82,0.4
+CNS depressant or toxic in overdose,Acetaminophen + Antidiabetic,80,0.4
+CNS depressant or toxic in overdose,Acetaminophen + Z-drug/barbiturate,79,0.4
+CNS depressant or toxic in overdose,Antidepressant + Salicylate,78,0.4
+CNS depressant or toxic in overdose,Antidepressant + Antidiabetic,77,0.4
+CNS depressant or toxic in overdose,Opioid + Salicylate,75,0.4
+CNS depressant or toxic in overdose,Cardiovascular drug + Z-drug/barbiturate,72,0.3
+CNS depressant or toxic in overdose,Antidepressant + Muscle relaxant,65,0.3
+CNS depressant or toxic in overdose,Acetaminophen + Muscle relaxant,61,0.3
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Muscle relaxant,60,0.3
+CNS depressant or toxic in overdose,Cardiovascular drug + Other toxic drug,48,0.2
+CNS depressant or toxic in overdose,Antipsychotic + Lithium,44,0.2
+CNS depressant or toxic in overdose,Cardiovascular drug + Sedating antihistamine,42,0.2
+CNS depressant or toxic in overdose,Acetaminophen + Other toxic drug,42,0.2
+CNS depressant or toxic in overdose,Antidepressant + Stimulant,41,0.2
+CNS depressant or toxic in overdose,Antidepressant + Lithium,39,0.2
+CNS depressant or toxic in overdose,Cardiovascular drug + Muscle relaxant,35,0.2
+CNS depressant or toxic in overdose,Muscle relaxant + Sedating antihistamine,35,0.2
+CNS depressant or toxic in overdose,Opioid + Stimulant,35,0.2
+Bleeding risk,SSRI/SNRI + Thrombolytic,34,0.2
+CNS depressant or toxic in overdose,Antipsychotic + Stimulant,34,0.2
+CNS depressant or toxic in overdose,Antipsychotic + Muscle relaxant,34,0.2
+CNS depressant or toxic in overdose,Benzodiazepine + Lithium,33,0.2
+CNS depressant or toxic in overdose,Opioid + Other toxic drug,30,0.1
+CNS depressant or toxic in overdose,Benzodiazepine + Stimulant,30,0.1
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Stimulant,28,0.1
+CNS depressant or toxic in overdose,Muscle relaxant + Z-drug/barbiturate,28,0.1
+CNS depressant or toxic in overdose,Antidiabetic + Sedating antihistamine,27,0.1
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Lithium,22,0.1
+CNS depressant or toxic in overdose,Salicylate + Z-drug/barbiturate,21,0.1
+CNS depressant or toxic in overdose,Antidiabetic + Z-drug/barbiturate,20,0.1
+CNS depressant or toxic in overdose,Other toxic drug + Sedating antihistamine,20,0.1
+CNS depressant or toxic in overdose,Benzodiazepine + Other toxic drug,18,0.1
+CNS depressant or toxic in overdose,Antidiabetic + Muscle relaxant,16,0.1
+Bleeding risk,Systemic corticosteroid + Thrombolytic,16,0.1
+CNS depressant or toxic in overdose,Antiepileptic/gabapentinoid + Other toxic drug,15,0.1
+CNS depressant or toxic in overdose,Antidepressant + Other toxic drug,15,0.1
+CNS depressant or toxic in overdose,Salicylate + Sedating antihistamine,15,0.1
+CNS depressant or toxic in overdose,Sedating antihistamine + Stimulant,15,0.1
+Bleeding risk,NSAID + Thrombolytic,14,0.1
+CNS depressant or toxic in overdose,Lithium + Z-drug/barbiturate,14,0.1
+CNS depressant or toxic in overdose,Other toxic drug + Salicylate,13,0.1
+CNS depressant or toxic in overdose,Muscle relaxant + Salicylate,12,0.1
+CNS depressant or toxic in overdose,Antidiabetic + Other toxic drug,11,0.1
+CNS depressant or toxic in overdose,Antipsychotic + Other toxic drug,10,0.0
+CNS depressant or toxic in overdose,Cardiovascular drug + Stimulant,10,0.0
+CNS depressant or toxic in overdose,Stimulant + Z-drug/barbiturate,9,0.0
+CNS depressant or toxic in overdose,Salicylate + Stimulant,9,0.0
+CNS depressant or toxic in overdose,Acetaminophen + Stimulant,6,0.0
+CNS depressant or toxic in overdose,Lithium + Sedating antihistamine,6,0.0
+CNS depressant or toxic in overdose,Other toxic drug + Z-drug/barbiturate,4,0.0
+CNS depressant or toxic in overdose,Cardiovascular drug + Lithium,4,0.0
+CNS depressant or toxic in overdose,Antidiabetic + Lithium,3,0.0
+CNS depressant or toxic in overdose,Lithium + Salicylate,3,0.0
+CNS depressant or toxic in overdose,Muscle relaxant + Stimulant,3,0.0
+CNS depressant or toxic in overdose,Antidiabetic + Stimulant,2,0.0
+CNS depressant or toxic in overdose,Acetaminophen + Lithium,1,0.0
+CNS depressant or toxic in overdose,Muscle relaxant + Other toxic drug,1,0.0
+CNS depressant or toxic in overdose,Lithium + Stimulant,1,0.0
+CNS depressant or toxic in overdose,Lithium + Other toxic drug,1,0.0
+CNS depressant or toxic in overdose,Other toxic drug + Stimulant,1,0.0

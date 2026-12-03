@@ -1,0 +1,28 @@
+{
+ "n": 300,
+ "rules_positive": 285,
+ "rules_negative": 15,
+ "agreement": 1.0,
+ "kappa": 1.0,
+ "sensitivity": [
+  1.0,
+  [
+   0.987,
+   1.0
+  ]
+ ],
+ "specificity": [
+  1.0,
+  [
+   0.796,
+   1.0
+  ]
+ ],
+ "ppv": [
+  1.0,
+  [
+   0.987,
+   1.0
+  ]
+ ]
+}

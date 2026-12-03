@@ -1,0 +1,6 @@
+,n,pct_all,only_DEATH,no_clinical_PT,lack_of_efficacy_or_progression,off_label,medication_error,informative_indication,consumer,physician,US,age_missing,age65
+None documented (all),507054.0,38.05,59.9,67.4,5.1,3.7,0.9,49.3,41.6,21.0,54.7,43.6,36.1
+a: no clinical event reported,341904.0,25.66,88.8,100.0,2.8,2.5,0.7,38.3,46.7,16.1,62.9,48.3,34.7
+b: clinical event recognised for a reported drug,33792.0,2.54,0.0,0.0,5.3,6.1,1.1,80.1,30.4,36.3,37.4,27.3,45.4
+c: other clinical event,131358.0,9.86,0.0,0.0,11.0,6.1,1.4,69.7,31.1,29.8,37.9,35.3,37.6
+All fatal cases,1332500.0,100.0,34.6,40.8,6.0,5.1,1.4,68.5,32.7,28.3,50.8,36.8,34.1

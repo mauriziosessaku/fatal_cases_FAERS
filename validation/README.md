@@ -20,3 +20,10 @@ its complete structured record: all PTs, indications, and drugs with their role.
 **Blinding.** The answer key is not stored in this repository. Running notebook 02 writes it to the output folder
 (`work/outputs/alternative_explanations/Fig5b_validation_key.xlsx`, ignored by git), so the reviewer should not run the
 notebook or open that file before finishing.
+
+## Result
+
+The form was completed by one blinded reviewer. The reviewer agreed with the rules on all 300 reports (285 with an
+explanation, 15 without): agreement 100%, Cohen's κ = 1.00; sensitivity 100% (95% CI 98.7–100), specificity 100%
+(95% CI 79.6–100), positive predictive value 100% (95% CI 98.7–100). Notebook 03 writes these statistics to
+`validation_summary.json`.

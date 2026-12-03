@@ -1,0 +1,33 @@
+category,explanation,n_any,pct_all,n_in_primary,pct_of_primary
+cat1,Haematological malignancy,159801,11.99,159513,28.4
+cat1,Solid or unspecified cancer,274763,20.62,272855,48.6
+cat1,Transplant or HIV,34961,2.62,34688,6.2
+cat1,Haemophagocytic lymphohistiocytosis,3957,0.3,3944,0.7
+cat1,Pulmonary (arterial) hypertension,39153,2.94,39106,7.0
+cat1,Interstitial lung disease,15845,1.19,15817,2.8
+cat1,COPD,12886,0.97,12445,2.2
+cat1,Liver cirrhosis or varices,6370,0.48,5693,1.0
+cat1,End-stage renal disease,27051,2.03,26921,4.8
+cat1,Peptic ulcer disease (indication),2897,0.22,2856,0.5
+cat1,Heart failure (indication),11379,0.85,11351,2.0
+cat1,Psychiatric disorder (indication) with suicide or self-harm,3517,0.26,3504,0.6
+cat2,Completed suicide,50072,3.76,46438,35.2
+cat2,Suicide attempt or suicidal behaviour,5651,0.42,5396,4.1
+cat2,"Overdose, poisoning or toxicity to various agents",102293,7.68,95758,72.5
+cat2,Self-harm stated as indication,7021,0.53,6851,5.2
+cat3,Alcohol,16535,1.24,5196,16.4
+cat3,Illicit drug,23357,1.75,11570,36.6
+cat3,Non-medicinal toxin,1089,0.08,208,0.7
+cat3,Substance misuse or dependence,54272,4.07,26601,84.2
+cat4,Sepsis or serious infection,29947,2.25,15472,21.7
+cat4,Pneumonia,28231,2.12,14157,19.9
+cat4,COVID-19,17195,1.29,8876,12.5
+cat4,Ischaemic heart disease,21148,1.59,11826,16.6
+cat4,Heart failure,20595,1.55,9388,13.2
+cat4,Ischaemic stroke,11623,0.87,7418,10.4
+cat4,Pulmonary embolism,5333,0.4,2568,3.6
+cat4,Major haemorrhage,16354,1.23,6010,8.4
+cat4,Injury or external cause,11161,0.84,4550,6.4
+cat5,CNS depressant or toxic in overdose,47298,3.55,3022,14.6
+cat5,Bleeding risk,13840,1.04,9901,47.8
+cat5,Infection risk,45318,3.4,7935,38.3

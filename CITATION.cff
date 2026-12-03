@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this repository."
 title: "Fatal outcomes in FAERS, 2015–2026: analysis code"
 type: software
-version: 1.0.0
-date-released: 2026-11-20
+version: 1.1.0
+date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/mauriziosessaku/fatal_cases_FAERS"
 authors:
@@ -16,6 +16,9 @@ authors:
   - family-names: Boccia
     given-names: Angela
     affiliation: "University of Copenhagen, Denmark; University of Bologna, Italy"
+  - family-names: Battini
+    given-names: Vera
+    affiliation: "ASST Fatebenefratelli-Sacco University Hospital, Università degli Studi di Milano, Milan, Italy"
   - family-names: Sessa
     given-names: Maurizio
     affiliation: "Department of Drug Design and Pharmacology, University of Copenhagen, Denmark"
@@ -27,7 +30,7 @@ keywords:
   - ATC classification
 preferred-citation:
   type: article
-  title: "Reports with fatal outcomes in the FDA Adverse Event Reporting System, 2015–2026: clinical context and alternative explanations for death"
+  title: "Alternative explanations for death in 1.3 million fatal reports to the FDA Adverse Event Reporting System, 2015–2026"
   authors:
     - family-names: Barbieri
       given-names: Maria Antonietta
@@ -35,6 +38,8 @@ preferred-citation:
       given-names: Francesco Paolo
     - family-names: Boccia
       given-names: Angela
+    - family-names: Battini
+      given-names: Vera
     - family-names: Sessa
       given-names: Maurizio
   year: 2026

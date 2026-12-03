@@ -1,0 +1,14 @@
+element,rule
+Allocation,highly complex > underlying disease > suicide/overdose > alcohol/illicit/toxin > competing condition > other drugs > none
+Underlying disease,U01-U12 on PTs and informative indications; U13 only with a suicide or self-harm PT; U14-U16 not used
+"Suicide, overdose or poisoning",S01-S03
+"Alcohol, illicit drug or toxin",A01-A05
+"Competing: infection (C01, C02)",not counted if a reported drug is in the IMMUNO lexicon
+Competing: COVID-19 (C03),always counted
+"Competing: C04, C05, ischaemic stroke, C07",not counted if a reported drug is in the cardiovascular-risk list
+"Competing: haemorrhage (C09, haemorrhagic stroke, subdural haematoma)",not counted if a reported drug is in the BLEED lexicon
+Competing: injury (C11 without subdural haematoma),always counted
+Not used at case level,"C08 respiratory failure, C10 organ failure, C12 other acute events"
+Other drugs with the same risk,">=2 pharmacological groups of the lexicon of the reported event family (any role), >=1 suspected"
+Highly complex,">=20 suspected products, or >=10 and >=20 PTs"
+Cardiovascular-risk list,"IBUPROFEN; NAPROXEN; DICLOFENAC; MELOXICAM; CELECOXIB; ETORICOXIB; ROFECOXIB; KETOROLAC; INDOMETHACIN; INDOMETACIN; PIROXICAM; NABUMETONE; ETODOLAC; KETOPROFEN; TOFACITINIB; BARICITINIB; UPADACITINIB; FILGOTINIB; RUXOLITINIB; LENALIDOMIDE; THALIDOMIDE; POMALIDOMIDE; \w*ESTRADIOL; ESTROGENS?\b[\w ,]*; CONJUGATED ESTROGENS; ESTRIOL; DROSPIRENONE; LEVONORGESTREL; NORETHINDRONE; NORETHISTERONE; NORGESTIMATE; DESOGESTREL; ETONOGESTREL; MEDROXYPROGESTERONE; RALOXIFENE; BAZEDOXIFENE; TAMOXIFEN; TESTOSTERONE; EPOETIN; DARBEPOETIN; TRANEXAMIC ACID; BEVACIZUMAB; RAMUCIRUMAB; AFLIBERCEPT; PONATINIB; NILOTINIB; SUNITINIB; SORAFENIB; LENVATINIB; PAZOPANIB; AXITINIB; CABOZANTINIB; REGORAFENIB; VANDETANIB; DASATINIB; IMATINIB; DOXORUBICIN; DAUNORUBICIN; EPIRUBICIN; IDARUBICIN; MITOXANTRONE; TRASTUZUMAB; PERTUZUMAB; FLUOROURACIL; CAPECITABINE; CARFILZOMIB; PIOGLITAZONE; ROSIGLITAZONE; DRONEDARONE; CILOSTAZOL; ITRACONAZOLE; CIPROFLOXACIN; LEVOFLOXACIN; MOXIFLOXACIN; OFLOXACIN; TOCILIZUMAB; SUMATRIPTAN; ERGOTAMINE; ROMOSOZUMAB; EMICIZUMAB; FACTOR VIIA; PROTHROMBIN COMPLEX; CLOZAPINE; OLANZAPINE; QUETIAPINE; RISPERIDONE; HALOPERIDOL"
