@@ -26,8 +26,8 @@ condition; other drugs with the same risk only; highly complex report; or none d
 
 For the 30 most frequent ATC class × event combinations (84,980 distinct deaths), notebook 02 gives the explanations in
 more detail (Figures 4–6, e.g. [combinations 1–10](docs/img/figure4.jpg); compact summary in
-[Supplementary Figure S7](docs/img/figureS7.jpg)). The rules were validated on 300 reports against a blinded reviewer
-(agreement 100%, κ = 1.00).
+[Supplementary Figure S7](docs/img/figureS7.jpg)). The rules were validated on 300 reports against a blinded reviewer: of the
+278 reports the reviewer could judge, the rules agreed in 269 (96.8%; PPV 100%), see `validation/README.md`.
 
 > **What this analysis is not:** it is not a disproportionality analysis or a causality assessment. A documented
 > alternative explanation means that another cause is recorded in the report, not that the drug did not contribute;
@@ -52,7 +52,8 @@ more detail (Figures 4–6, e.g. [combinations 1–10](docs/img/figure4.jpg); co
 │   ├── README.md                           which file is which figure or table of the paper
 │   ├── descriptive/                        published outputs of notebook 01 (figures as 600-dpi JPG, tables as CSV)
 │   ├── alternative_explanations/           published outputs of notebook 02
-│   └── case_level/                         published outputs of notebook 03
+│   ├── case_level/                         published outputs of notebook 03
+│   └── validation/                         validation of the rules against the reviewer (notebook 03, Section 11)
 ├── docs/
 │   ├── methods_alternative_explanations.md rule engine, categories, sensitivity analyses, validation
 │   ├── rules/                              rule set, drug lexicons, event families and unit tests as CSV
@@ -86,7 +87,7 @@ jupyter lab        # run 01_descriptive_analysis.ipynb, then 02_alternative_expl
 
 * **Paths.** Defaults are relative to the repository. They can be changed in the first code cell of each notebook or
   through environment variables: `FAERS_FATAL_DIR`, `CKPT_DIR`, `OUT_DIR` (notebook 01) and `FIG5B_PAIRS_SOURCE`,
-  `FIG5B_RAW_SOURCE`, `FIG5B_OUT_DIR` (notebook 02), `CKPT_DIR`, `OUT_DIR`, `VALIDATION_KEY` (notebook 03).
+  `FIG5B_RAW_SOURCE`, `FIG5B_OUT_DIR` (notebook 02), `CKPT_DIR`, `OUT_DIR`, `VALIDATION_FORM`, `VALIDATION_KEY` (notebook 03).
 * **Google Colab.** Both notebooks run on Colab. Upload the repository (or clone it) and the input files to Google
   Drive and set the paths in the first cell; the notebooks mount Drive automatically.
 * **Memory.** Notebook 01 needs about 12 GB of RAM for Parts 1–2 (run once; every heavy step writes a parquet

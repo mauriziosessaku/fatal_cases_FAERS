@@ -95,5 +95,4 @@ Supplementary Table S5):
 | Underlying disease | counted only when reported as a PT |
 | Malignancy as reaction | malignancy reported only as a reaction term not counted (e.g. litigation reports on ranitidine) |
 
-Result of the validation (300 reports, one blinded reviewer): agreement 100%, κ = 1.00; sensitivity 100% (95% CI
-98.7–100), specificity 100% (79.6–100), PPV 100% (98.7–100).
+Result of the validation (300 reports, one blinded reviewer): the reviewer judged 278 reports assessable (all with an explanation for the death) and 22 not assessable; on the 278, the rules agreed in 269 (96.8%, 95% CI 94.0–98.3): sensitivity 96.8% and positive predictive value 100% (95% CI 98.6–100). The reviewer judged no report to be without an explanation, so specificity cannot be estimated and Cohen's κ is not informative (0 by construction). Details in `validation/README.md`.

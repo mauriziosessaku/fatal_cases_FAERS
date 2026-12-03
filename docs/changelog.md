@@ -11,7 +11,9 @@
   1–6, Supplementary Figures S1–S10, Supplementary Tables S1–S7 in order of citation). Former Figures 3–5 are now
   Figures 4–6; former Supplementary Figure S10 is now S7; former Supplementary Figures S7–S9 are now S8–S10; former
   Supplementary Table S5 is now S7.
-* **Validation.** Completed by one blinded reviewer: agreement 100% (κ = 1.00).
+* **Validation.** Completed by one blinded reviewer; the completed form, the answer key and the agreement statistics
+  are now in the repository (`validation/`, `results/validation/`). Of 278 assessable reports, the rules agreed with
+  the reviewer in 269 (96.8%).
 
 ## 1.0.0 (November 2026), revised submission
 

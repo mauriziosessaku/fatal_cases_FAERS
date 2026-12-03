@@ -35,7 +35,8 @@
 # ### Inputs
 # Checkpoints written by notebook 01 (`work/checkpoints/`): `demo_dedup.parquet`, `reac_dedup.parquet`,
 # `indi_dedup.parquet`, `drug_ai.parquet`, `pid_atc.parquet`, `case_setting.parquet`.
-# Optional: `Fig5b_validation_key.xlsx` written by notebook 02 (validation statistics).
+# Validation: the reviewer's completed form and the answer key (`validation/validation_form_completed.xlsx`,
+# `validation/validation_key.xlsx`; the key is also written by notebook 02).
 #
 # ### Outputs (`work/outputs/case_level/`)
 # | File | Paper |
@@ -45,7 +46,8 @@
 # | `sensitivity_analyses.csv`, `categories_by_class_top30.csv` | Supplementary Table S6 |
 # | `case_level_rules.csv` | Supplementary Table S5 |
 # | `case_level_allocation.parquet` | category of every case (PRIMARYID, CASEID) |
-# | `key_numbers.json`, `validation_summary.json` | numbers quoted in the text |
+# | `key_numbers.json` | numbers quoted in the text |
+# | `validation_summary.json`, `validation_crosstab.csv`, `validation_category_agreement.csv`, `validation_discordant.csv` | validation of the rules (Section 3.5) |
 #
 # Runtime ≈ 3 min; peak RAM ≈ 5 GB.
 
@@ -61,8 +63,8 @@ REPO_DIR = os.environ.get('REPO_DIR', os.path.dirname(os.getcwd()) if os.path.ba
 CKPT_DIR = os.environ.get('CKPT_DIR', os.path.join(REPO_DIR, 'work', 'checkpoints'))
 OUT_DIR = os.environ.get('OUT_DIR', os.path.join(REPO_DIR, 'work', 'outputs', 'case_level'))
 RULES_SCRIPT = os.path.join(REPO_DIR, 'scripts', '02_alternative_explanations.py')
-VALIDATION_KEY = os.environ.get('VALIDATION_KEY', os.path.join(REPO_DIR, 'work', 'outputs', 'alternative_explanations',
-                                                                'Fig5b_validation_key.xlsx'))
+VALIDATION_KEY = os.environ.get('VALIDATION_KEY', os.path.join(REPO_DIR, 'validation', 'validation_key.xlsx'))
+VALIDATION_FORM = os.environ.get('VALIDATION_FORM', os.path.join(REPO_DIR, 'validation', 'validation_form_completed.xlsx'))
 os.makedirs(OUT_DIR, exist_ok=True)
 print('checkpoints:', CKPT_DIR, '| outputs:', OUT_DIR)
 
@@ -506,7 +508,7 @@ plt.close(fig)
 print('Figure 3 saved')
 
 # %% [markdown]
-# ## 10. Supplementary Table S5 (case-level rules), allocation file, key numbers and validation statistics
+# ## 10. Supplementary Table S5 (case-level rules), allocation file and key numbers
 
 # %%
 pd.DataFrame([
@@ -535,18 +537,60 @@ KEY = dict(N=N, alt=int(alt.sum()), alt_pct=round(alt.mean() * 100, 1),
            mal_pt_only=int(mal_pt_only.sum()), ranitidine_mal_pt_only=int((rani & mal_pt_only).sum()))
 json.dump(KEY, open(os.path.join(OUT_DIR, 'key_numbers.json'), 'w'), indent=1)
 
+# %% [markdown]
+# ## 11. Validation of the rules against the blinded reviewer (300 reports of notebook 02)
+# The reviewer answered, for each report, whether it documents an explanation for the death other than the class → event
+# relationship (Y/N/U) and, optionally, which categories (1–6). Reports marked U (cannot judge) are excluded from the
+# statistics, as pre-specified. Wilson 95% confidence intervals.
+
+# %%
 def wilson(k, n, z=1.96):
-    if n == 0: return (np.nan, np.nan)
+    if n == 0: return [None, None, None]
     p = k / n; d = 1 + z * z / n; c = (p + z * z / (2 * n)) / d
     h = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
-    return round(c - h, 3), round(c + h, 3)
-# Validation (notebook 02 sample of 300 reports). The reviewer's completed form is not public; the reviewer agreed with
-# the rules on all 300 reports, so the 2x2 table is diagonal and the statistics follow from the key.
-if os.path.exists(VALIDATION_KEY):
-    key = pd.read_excel(VALIDATION_KEY)
-    tp = int(key['not_attributable'].astype(bool).sum()); tn = len(key) - tp
-    VAL = dict(n=len(key), rules_positive=tp, rules_negative=tn, agreement=1.0, kappa=1.0,
-               sensitivity=[1.0, wilson(tp, tp)], specificity=[1.0, wilson(tn, tn)], ppv=[1.0, wilson(tp, tp)])
+    return [round(p, 4), round(c - h, 4), round(c + h, 4)]
+def kappa(a, b):
+    a, b = np.asarray(a, bool), np.asarray(b, bool); po = (a == b).mean()
+    pe = a.mean() * b.mean() + (1 - a.mean()) * (1 - b.mean())
+    return round((po - pe) / (1 - pe), 3) if pe < 1 else None
+
+if os.path.exists(VALIDATION_FORM) and os.path.exists(VALIDATION_KEY):
+    form = pd.read_excel(VALIDATION_FORM, sheet_name='Review')
+    vkey = pd.read_excel(VALIDATION_KEY)
+    v = form.merge(vkey[['review_id', 'PRIMARYID', 'primary', 'not_attributable', 'cat1', 'cat2', 'cat3', 'cat4', 'cat5',
+                         'mega']], on='review_id', suffixes=('', '_key'))
+    assert len(v) == 300 and (v['PRIMARYID'].astype(str) == v['PRIMARYID_key'].astype(str)).all()
+    v['reviewer'] = v['R_alternative (Y/N/U)'].astype(str).str.strip().str.upper()
+    v['rules'] = np.where(v['not_attributable'].astype(bool), 'Y', 'N')
+    XT = pd.crosstab(v['rules'].map({'Y': 'rules: explanation', 'N': 'rules: none'}), v['reviewer'], margins=True)
+    XT.to_csv(os.path.join(OUT_DIR, 'validation_crosstab.csv'))
+    a_ = v[v['reviewer'].isin(['Y', 'N'])]
+    alg, ref = (a_['rules'] == 'Y').values, (a_['reviewer'] == 'Y').values
+    tp, fp = int((alg & ref).sum()), int((alg & ~ref).sum()); fn, tn = int((~alg & ref).sum()), int((~alg & ~ref).sum())
+    VAL = dict(n_sample=len(v), reviewer_Y=int((v['reviewer'] == 'Y').sum()), reviewer_N=int((v['reviewer'] == 'N').sum()),
+               reviewer_U=int((v['reviewer'] == 'U').sum()), rules_explanation=int((v['rules'] == 'Y').sum()),
+               rules_none=int((v['rules'] == 'N').sum()), n_assessed=len(a_), TP=tp, FP=fp, FN=fn, TN=tn,
+               agreement=wilson(tp + tn, len(a_)), sensitivity=wilson(tp, tp + fn), specificity=wilson(tn, tn + fp),
+               PPV=wilson(tp, tp + fp), NPV=wilson(tn, tn + fn), kappa=kappa(alg, ref),
+               agreement_U_as_disagreement=round((tp + tn) / len(v), 4),
+               note=('[proportion, 95% CI low, 95% CI high]; U excluded. Kappa is not informative when the reviewer '
+                     'uses one answer only (no N): it is 0 by construction, and specificity is not estimable.'))
     json.dump(VAL, open(os.path.join(OUT_DIR, 'validation_summary.json'), 'w'), indent=1)
-    print(VAL)
+    # category level, among the reports the reviewer judged Y
+    yv = v[v['reviewer'] == 'Y'].copy()
+    rc = yv['R_categories (1-6, comma-separated)'].astype(str).map(lambda s: {int(x) for x in re.findall(r'[1-6]', s)})
+    CATA = []
+    for i, (col, lab) in enumerate([('cat1', 'Underlying disease or indication'), ('cat2', 'Suicide, overdose or poisoning'),
+                                    ('cat3', 'Alcohol, illicit drug or toxin'), ('cat4', 'Competing fatal condition'),
+                                    ('cat5', 'Other drug with the same risk'), ('mega', 'Highly complex report')], 1):
+        r, a = rc.map(lambda s: i in s).values, yv[col].astype(bool).values
+        CATA.append(dict(category=i, label=lab, reviewer=int(r.sum()), rules=int(a.sum()), both=int((r & a).sum()),
+                         agreement_pct=round((r == a).mean() * 100, 1), kappa=kappa(a, r)))
+    CATA = pd.DataFrame(CATA); CATA.to_csv(os.path.join(OUT_DIR, 'validation_category_agreement.csv'), index=False)
+    disc = v[(v['reviewer'] != v['rules'])][['review_id', 'ATC_CLASS', 'PT_INDEX', 'primary', 'rules', 'reviewer',
+                                             'R_categories (1-6, comma-separated)', 'R_comment']]
+    disc.to_csv(os.path.join(OUT_DIR, 'validation_discordant.csv'), index=False)
+    print(XT); print(json.dumps(VAL, indent=1)); print(CATA.to_string(index=False))
+else:
+    print('validation files not found:', VALIDATION_FORM, VALIDATION_KEY)
 KEY
