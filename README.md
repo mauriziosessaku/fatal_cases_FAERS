@@ -1,6 +1,6 @@
 # Fatal outcomes in FAERS, 2015–2026
 
-Analysis code for the study **"Alternative explanations for death in 1.3 million fatal reports to the FDA Adverse Event Reporting System, 2015–2026"** by Maria Antonietta Barbieri, Francesco Paolo Speca, Angela Boccia,and Maurizio Sessa (Drug Safety Group, Department of Drug Design and Pharmacology, University of
+Analysis code for the study **"Alternative explanations for death in 1.3 million fatal reports to the FDA Adverse Event Reporting System, 2015–2026"** by Maria Antonietta Barbieri, Francesco Paolo Speca, Angela Boccia and Maurizio Sessa (Drug Safety Group, Department of Drug Design and Pharmacology, University of
 Copenhagen).
 
 The study assesses every Individual Case Safety Report (ICSR) with death recorded as an outcome in the FDA Adverse
